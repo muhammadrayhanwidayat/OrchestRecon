@@ -1,27 +1,31 @@
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
-env/
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
+
+# Packaging / build artifacts (anchored to repo root so tools/lib/ is NOT ignored)
+/build/
+/dist/
+/develop-eggs/
+/downloads/
+/eggs/
+/.eggs/
+/sdist/
+/var/
+/wheels/
 *.egg-info/
 .installed.cfg
 *.egg
-tests/
 
+# Virtualenvs
+/env/
+/.venv/
+/venv/
+
+# Secrets & scan output
 .env
-
-output/
-
+/orchestrecon.yml
+/output/
+/.orchestrecon-cache/
