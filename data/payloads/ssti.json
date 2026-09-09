@@ -1,0 +1,293 @@
+{
+  "category": "ssti",
+  "entries": [
+    {
+      "category": "ssti",
+      "confidence": "tentative",
+      "cwe": 1336,
+      "id": "ssti-detect",
+      "indicators": [
+        "49"
+      ],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "{{7*7}}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-template-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "DETECTION_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "detect"
+    },
+    {
+      "category": "ssti",
+      "confidence": "tentative",
+      "cwe": 1336,
+      "id": "ssti-detect-2",
+      "indicators": [
+        "49"
+      ],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "${7*7}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-template-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "DETECTION_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "detect"
+    },
+    {
+      "category": "ssti",
+      "confidence": "tentative",
+      "cwe": 1336,
+      "id": "ssti-detect-3",
+      "indicators": [
+        "49"
+      ],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "#{7*7}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-template-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "DETECTION_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "detect"
+    },
+    {
+      "category": "ssti",
+      "confidence": "tentative",
+      "cwe": 1336,
+      "id": "ssti-detect-4",
+      "indicators": [
+        "49"
+      ],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "<%= 7*7 %>",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-template-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "DETECTION_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "detect"
+    },
+    {
+      "category": "ssti",
+      "confidence": "tentative",
+      "cwe": 1336,
+      "id": "ssti-detect-5",
+      "indicators": [
+        "49"
+      ],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "{7*7}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-template-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "DETECTION_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "detect"
+    },
+    {
+      "category": "ssti",
+      "confidence": "tentative",
+      "cwe": 1336,
+      "id": "ssti-detect-6",
+      "indicators": [
+        "49"
+      ],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "#set($x=7*7)$x",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-template-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "DETECTION_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "detect"
+    },
+    {
+      "category": "ssti",
+      "confidence": "tentative",
+      "cwe": 1336,
+      "id": "ssti-detect-7",
+      "indicators": [
+        "49"
+      ],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "{{= 7*7}}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-template-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "DETECTION_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "detect"
+    },
+    {
+      "category": "ssti",
+      "confidence": "tentative",
+      "cwe": 1336,
+      "id": "ssti-fingerprint",
+      "indicators": [
+        "49",
+        "7777777"
+      ],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "{{7*'7'}}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-template-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "ENGINE_FINGERPRINTS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "fingerprint"
+    },
+    {
+      "category": "ssti",
+      "confidence": "tentative",
+      "cwe": 1336,
+      "id": "ssti-fingerprint-3",
+      "indicators": [
+        "\\d{4}"
+      ],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "${.now}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-template-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "ENGINE_FINGERPRINTS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "fingerprint"
+    },
+    {
+      "category": "ssti",
+      "confidence": "tentative",
+      "cwe": 1336,
+      "id": "ssti-fingerprint-4",
+      "indicators": [
+        "SECRET_KEY|DEBUG"
+      ],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "{{config}}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-template-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "ENGINE_FINGERPRINTS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "fingerprint"
+    },
+    {
+      "category": "ssti",
+      "confidence": "tentative",
+      "cwe": 0,
+      "id": "ssti-vault-fuzzing",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "",
+      "payload": "Request: GET /profile/{{7*7}}",
+      "provenance": [
+        {
+          "ref": "vault:my learning/WEB PENTESTING/injection advance/SSTI.md#fuzzing",
+          "source": "vault"
+        }
+      ],
+      "severity": "medium",
+      "tags": [
+        "vault"
+      ],
+      "technique": "vault-fuzzing"
+    }
+  ],
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,56 @@
+{
+  "counts": {
+    "methodology_sections": 31,
+    "payload_entries": 178,
+    "payload_files": 16,
+    "signature_files": 5,
+    "wordlists": 7
+  },
+  "digest": "ec6f5494e491699eaac1ae68618bc40070a245cf19357409e88fbedf5bc023f8",
+  "files": [
+    "data/methodology/api.json",
+    "data/methodology/recon.json",
+    "data/methodology/web.json",
+    "data/payloads/cache_poisoning.json",
+    "data/payloads/command_injection.json",
+    "data/payloads/cors.json",
+    "data/payloads/directory_traversal.json",
+    "data/payloads/graphql.json",
+    "data/payloads/host_header.json",
+    "data/payloads/jwt.json",
+    "data/payloads/nosqli.json",
+    "data/payloads/open_redirect.json",
+    "data/payloads/prototype_pollution.json",
+    "data/payloads/sqli.json",
+    "data/payloads/ssrf.json",
+    "data/payloads/ssti.json",
+    "data/payloads/waf_bypass.json",
+    "data/payloads/xss.json",
+    "data/payloads/xxe.json",
+    "data/scoring/internal_ports.json",
+    "data/scoring/port_risk_weights.json",
+    "data/scoring/tech_risk.json",
+    "data/signatures/db_errors.json",
+    "data/signatures/hash_patterns.json",
+    "data/signatures/secrets.json",
+    "data/signatures/takeover_cnames.json",
+    "data/signatures/traversal_indicators.json",
+    "data/wordlists/admin_endpoints.txt",
+    "data/wordlists/api_endpoints.txt",
+    "data/wordlists/cache_deception_paths.txt",
+    "data/wordlists/file_params.txt",
+    "data/wordlists/host_headers.txt",
+    "data/wordlists/jwt_secrets.txt",
+    "data/wordlists/redirect_params.txt",
+    "docs/methodology.md"
+  ],
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "redactions": 194,
+  "schema_version": 1,
+  "warnings": [
+    "performing-web-application-firewall-bypass/scripts/agent.py: non-literal symbol=encodings scope=local"
+  ]
+}

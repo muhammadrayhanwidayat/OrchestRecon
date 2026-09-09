@@ -1,0 +1,628 @@
+{
+  "domain": "api",
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "schema_version": 1,
+  "sections": [
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#broken-function-level-authorisation-bfla",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "BFLA terjadi saat **pengguna dengan hak akses rendah** (misalnya: sales atau HR) dapat **menjalankan fungsi administratif**."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#broken-function-level-authorisation-bfla",
+            "source": "vault"
+          },
+          "text_en": "Umumnya disebabkan oleh:",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#broken-function-level-authorisation-bfla",
+            "source": "vault"
+          },
+          "text_en": "**Kontrol akses kompleks** (roles, hierarki, grup)",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#broken-function-level-authorisation-bfla",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "**Pemisahan fungsi admin dan user yang tidak jelas**"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#broken-function-level-authorisation-bfla",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Mirip dengan IDOR (Insecure Direct Object Reference), tetapi pada level **fungsi**, bukan hanya objek."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#broken-function-level-authorisation-bfla",
+            "source": "vault"
+          },
+          "text_en": "Menargetkan prinsip keamanan:",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#broken-function-level-authorisation-bfla",
+            "source": "vault"
+          },
+          "text_en": "**Authorisation**",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#broken-function-level-authorisation-bfla",
+            "source": "vault"
+          },
+          "text_en": "**Non-repudiation**",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#broken-function-level-authorisation-bfla",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Penyerang bisa:"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#broken-function-level-authorisation-bfla",
+            "source": "vault"
+          },
+          "text_en": "**Menyamar sebagai user lain**",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#broken-function-level-authorisation-bfla",
+            "source": "vault"
+          },
+          "text_en": "**Menjalankan fungsi admin**",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#broken-function-level-authorisation-bfla",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "**Mengakses atau memodifikasi data sensitif**"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#broken-function-level-authorisation-bfla",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Gunakan Chrome dan Talend API Tester di VM."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#broken-function-level-authorisation-bfla",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Bob ditugaskan membuat dashboard admin untuk eksekutif perusahaan."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#broken-function-level-authorisation-bfla",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Endpoint yang dibuat:"
+        }
+      ],
+      "id": "api-owasp-api-broken-function-level-authorisation-bfla",
+      "source": {
+        "ref": "vault:my learning/owasp api.md#broken-function-level-authorisation-bfla",
+        "source": "vault"
+      },
+      "title_en": "Broken Function Level Authorisation (BFLA)",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#owasp-api-security-top-10",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Pelanggaran data Twitter:  Pada Juni 2022, data lebih dari 5,4 juta pengguna [Twitter](https://privacy.twitter.com/en/blog/2022/an-issue-affecting-some-anonymous-accounts) dijual di web gelap. Peretas melakukan pelanggaran tersebut dengan memanfaatkan zero-day di API Twitter yang menampilkan akun Twitter berdasarkan nomor ponsel atau email."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#owasp-api-security-top-10",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Pelanggaran data PIXLR: Pada Januari 2021, PIXLR, sebuah aplikasi penyunting foto daring, mengalami pelanggaran data yang berdampak pada sekitar 1,9 juta pengguna. Semua data yang diretas dibocorkan ke forum web gelap, termasuk nama pengguna, alamat email, negara, dan kata sandi yang di-hash."
+        }
+      ],
+      "id": "api-owasp-api-owasp-api-security-top-10",
+      "source": {
+        "ref": "vault:my learning/owasp api.md#owasp-api-security-top-10",
+        "source": "vault"
+      },
+      "title_en": "OWASP API Security Top 10",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-i-broken-object-level-authorisation-bola",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "**BOLA (Broken Object Level Authorization)** mengacu pada _Insecure Direct Object Reference (IDOR)_, yaitu kondisi saat pengguna mengakses resource tanpa otorisasi yang sah dengan memanipulasi input."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-i-broken-object-level-authorisation-bola",
+            "source": "vault"
+          },
+          "text_en": "Kontrol biasanya diimplementasikan dalam _Models_ (dalam arsitektur Model-View-Controller) di tingkat kode.",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-i-broken-object-level-authorisation-bola",
+            "source": "vault"
+          },
+          "text_en": "Tanpa kontrol akses, dapat terjadi:",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-i-broken-object-level-authorisation-bola",
+            "source": "vault"
+          },
+          "text_en": "Kebocoran data.",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-i-broken-object-level-authorisation-bola",
+            "source": "vault"
+          },
+          "text_en": "Pengambilalihan akun.",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-i-broken-object-level-authorisation-bola",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Data pengguna/subscriber penting untuk reputasi organisasi."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-i-broken-object-level-authorisation-bola",
+            "source": "vault"
+          },
+          "text_en": "Kebocoran data dapat menyebabkan kerugian finansial besar.",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-i-broken-object-level-authorisation-bola",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "VM menjalankan Chrome dan Talend API Tester otomatis."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-i-broken-object-level-authorisation-bola",
+            "source": "vault"
+          },
+          "text_en": "Bob, developer API di Company MHT, membuat endpoint:",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-i-broken-object-level-authorisation-bola",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Contoh request:"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-i-broken-object-level-authorisation-bola",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Endpoint **tidak memvalidasi** API call yang masuk."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-i-broken-object-level-authorisation-bola",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Tidak mengecek apakah pemanggil API **memiliki otorisasi**."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-i-broken-object-level-authorisation-bola",
+            "source": "vault"
+          },
+          "text_en": "Implementasi _authorisation mechanism_.",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-i-broken-object-level-authorisation-bola",
+            "source": "vault"
+          },
+          "text_en": "Gunakan **Authorization-Token** di header.",
+          "text_id": ""
+        }
+      ],
+      "id": "api-owasp-api-vulnerability-i-broken-object-level-authorisation-bola",
+      "source": {
+        "ref": "vault:my learning/owasp api.md#vulnerability-i-broken-object-level-authorisation-bola",
+        "source": "vault"
+      },
+      "title_en": "Vulnerability I - Broken Object Level Authorisation (BOLA)",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-ii-broken-user-authentication-bua",
+            "source": "vault"
+          },
+          "text_en": "BUA terjadi ketika endpoint API mengizinkan penyerang:",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-ii-broken-user-authentication-bua",
+            "source": "vault"
+          },
+          "text_en": "Mengakses database",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-ii-broken-user-authentication-bua",
+            "source": "vault"
+          },
+          "text_en": "Memperoleh hak akses lebih tinggi",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-ii-broken-user-authentication-bua",
+            "source": "vault"
+          },
+          "text_en": "Penyebab utama:",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-ii-broken-user-authentication-bua",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Implementasi autentikasi yang salah (misal query email/password yang salah)"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-ii-broken-user-authentication-bua",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Tidak adanya mekanisme keamanan (seperti header otorisasi, token, dll)"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-ii-broken-user-authentication-bua",
+            "source": "vault"
+          },
+          "text_en": "Penyerang dapat menyalahgunakan endpoint autentikasi → akibatnya:",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-ii-broken-user-authentication-bua",
+            "source": "vault"
+          },
+          "text_en": "Kebocoran data",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-ii-broken-user-authentication-bua",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Penghapusan atau modifikasi data"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-ii-broken-user-authentication-bua",
+            "source": "vault"
+          },
+          "text_en": "Pengambilalihan akun",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-ii-broken-user-authentication-bua",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Hacker sering menggunakan skrip untuk:"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-ii-broken-user-authentication-bua",
+            "source": "vault"
+          },
+          "text_en": "Mencari tahu pengguna",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-ii-broken-user-authentication-bua",
+            "source": "vault"
+          },
+          "text_en": "Mengidentifikasi endpoint autentikasi",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-ii-broken-user-authentication-bua",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Sistem autentikasi yang buruk memungkinkan identitas pengguna lain diambil alih."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-ii-broken-user-authentication-bua",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Gunakan Chrome dan Talend API Tester dalam VM."
+        }
+      ],
+      "id": "api-owasp-api-vulnerability-ii-broken-user-authentication-bua",
+      "source": {
+        "ref": "vault:my learning/owasp api.md#vulnerability-ii-broken-user-authentication-bua",
+        "source": "vault"
+      },
+      "title_en": "Vulnerability II - Broken User Authentication (BUA)",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iii-excessive-data-exposure",
+            "source": "vault"
+          },
+          "text_en": "Terjadi saat aplikasi mengembalikan **terlalu banyak informasi** dalam response API.",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iii-excessive-data-exposure",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Developer cenderung mengembalikan semua properti objek dan menyerahkan tugas filter data ke front-end."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iii-excessive-data-exposure",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Akibatnya, penyerang bisa **mencegat response** dan mengambil data sensitif dari sana."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iii-excessive-data-exposure",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Tools pendeteksi runtime atau security scanner bisa memberi peringatan, tapi **tidak bisa membedakan** antara data sah dan data sensitif yang seharusnya tidak dikirim."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iii-excessive-data-exposure",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Aktor jahat bisa:"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iii-excessive-data-exposure",
+            "source": "vault"
+          },
+          "text_en": "Mengendus traffic",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iii-excessive-data-exposure",
+            "source": "vault"
+          },
+          "text_en": "Mengakses data rahasia seperti:",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iii-excessive-data-exposure",
+            "source": "vault"
+          },
+          "text_en": "Nomor telepon",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iii-excessive-data-exposure",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Token sensitif dari response dapat digunakan untuk memanggil endpoint penting lainnya."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iii-excessive-data-exposure",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Gunakan Chrome dan Talend API Tester di VM."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iii-excessive-data-exposure",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "MHT meluncurkan portal komentar yang menyimpan:"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iii-excessive-data-exposure",
+            "source": "vault"
+          },
+          "text_en": "Komentar user",
+          "text_id": ""
+        }
+      ],
+      "id": "api-owasp-api-vulnerability-iii-excessive-data-exposure",
+      "source": {
+        "ref": "vault:my learning/owasp api.md#vulnerability-iii-excessive-data-exposure",
+        "source": "vault"
+      },
+      "title_en": "Vulnerability III - Excessive Data Exposure",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iv-lack-of-resources-rate-limiting",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Terjadi ketika **tidak ada batasan**:"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iv-lack-of-resources-rate-limiting",
+            "source": "vault"
+          },
+          "text_en": "Frekuensi permintaan client ke API",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iv-lack-of-resources-rate-limiting",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Ukuran file atau data yang dikirim"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iv-lack-of-resources-rate-limiting",
+            "source": "vault"
+          },
+          "text_en": "Menurunnya performa server API",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iv-lack-of-resources-rate-limiting",
+            "source": "vault"
+          },
+          "text_en": "Serangan **DoS (Denial of Service)**",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iv-lack-of-resources-rate-limiting",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Layanan menjadi tidak tersedia"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iv-lack-of-resources-rate-limiting",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Pengguna (penyerang) mengunggah file GB-an atau mengirim request beruntun tanpa batas."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iv-lack-of-resources-rate-limiting",
+            "source": "vault"
+          },
+          "text_en": "Komputasi server",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iv-lack-of-resources-rate-limiting",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Penyerang menggunakan metode ini untuk membuat layanan organisasi **tidak tersedia**, merusak reputasi dan menyebabkan kerugian."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iv-lack-of-resources-rate-limiting",
+            "source": "vault"
+          },
+          "text_en": "Form login **tanpa captcha** memungkinkan spam query otomatis via skrip Python sederhana.",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp api.md#vulnerability-iv-lack-of-resources-rate-limiting",
+            "source": "vault"
+          },
+          "text_en": "Menyerang prinsip **Availability** dalam keamanan.",
+          "text_id": ""
+        }
+      ],
+      "id": "api-owasp-api-vulnerability-iv-lack-of-resources-rate-limiting",
+      "source": {
+        "ref": "vault:my learning/owasp api.md#vulnerability-iv-lack-of-resources-rate-limiting",
+        "source": "vault"
+      },
+      "title_en": "Vulnerability IV - Lack of Resources & Rate Limiting",
+      "title_id": ""
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "category": "host_header",
+  "entries": [
+    {
+      "category": "host_header",
+      "confidence": "tentative",
+      "cwe": 644,
+      "id": "host-header-duplicate-host",
+      "indicators": [
+        "{{OOB_DOMAIN}} reflected"
+      ],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "Host: {{TARGET}}\r\nX-Forwarded-Host: {{OOB_DOMAIN}}",
+      "provenance": [
+        {
+          "ref": "PortSwigger - duplicate Host headers",
+          "source": "curated"
+        }
+      ],
+      "severity": "medium",
+      "tags": [
+        "host-header"
+      ],
+      "technique": "duplicate-host"
+    },
+    {
+      "category": "host_header",
+      "confidence": "tentative",
+      "cwe": 644,
+      "id": "host-header-host-override",
+      "indicators": [
+        "OOB interaction",
+        "{{OOB_DOMAIN}} reflected in body/links"
+      ],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "Host: {{OOB_DOMAIN}}",
+      "provenance": [
+        {
+          "ref": "PortSwigger - HTTP Host header attacks",
+          "source": "curated"
+        }
+      ],
+      "severity": "medium",
+      "tags": [
+        "host-header"
+      ],
+      "technique": "host-override"
+    },
+    {
+      "category": "host_header",
+      "confidence": "tentative",
+      "cwe": 644,
+      "id": "host-header-host-with-embedded-creds",
+      "indicators": [
+        "{{OOB_DOMAIN}} reachable"
+      ],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "Host: {{TARGET}}:@{{OOB_DOMAIN}}",
+      "provenance": [
+        {
+          "ref": "PortSwigger - Host header parsing discrepancies",
+          "source": "curated"
+        }
+      ],
+      "severity": "medium",
+      "tags": [
+        "host-header"
+      ],
+      "technique": "host-with-embedded-creds"
+    },
+    {
+      "category": "host_header",
+      "confidence": "tentative",
+      "cwe": 640,
+      "id": "host-header-password-reset-poisoning",
+      "indicators": [
+        "reset link host = {{OOB_DOMAIN}} (indicator only - do NOT trigger a real reset)"
+      ],
+      "kind": "header",
+      "mode": "aggressive",
+      "owasp": "A05:2021",
+      "payload": "X-Forwarded-Host: {{OOB_DOMAIN}}  (against password-reset endpoint)",
+      "provenance": [
+        {
+          "ref": "PortSwigger - Password reset poisoning",
+          "source": "curated"
+        }
+      ],
+      "severity": "high",
+      "tags": [
+        "host-header",
+        "password-reset"
+      ],
+      "technique": "password-reset-poisoning"
+    },
+    {
+      "category": "host_header",
+      "confidence": "tentative",
+      "cwe": 644,
+      "id": "host-header-scheme-downgrade",
+      "indicators": [
+        "redirect to http:// scheme"
+      ],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "X-Forwarded-Scheme: http",
+      "provenance": [
+        {
+          "ref": "PortSwigger - X-Forwarded-Scheme / cache poisoning",
+          "source": "curated"
+        }
+      ],
+      "severity": "low",
+      "tags": [
+        "host-header"
+      ],
+      "technique": "scheme-downgrade"
+    },
+    {
+      "category": "host_header",
+      "confidence": "tentative",
+      "cwe": 644,
+      "id": "host-header-x-forwarded-host",
+      "indicators": [
+        "OOB interaction",
+        "{{OOB_DOMAIN}} reflected"
+      ],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "X-Forwarded-Host: {{OOB_DOMAIN}}",
+      "provenance": [
+        {
+          "ref": "PortSwigger - HTTP Host header attacks",
+          "source": "curated"
+        }
+      ],
+      "severity": "medium",
+      "tags": [
+        "host-header"
+      ],
+      "technique": "x-forwarded-host"
+    }
+  ],
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "schema_version": 1
+}

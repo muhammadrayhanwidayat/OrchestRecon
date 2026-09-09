@@ -1,0 +1,35 @@
+{
+  "default": 3.0,
+  "provenance": [
+    {
+      "file": "scripts/agent.py",
+      "license": "Apache-2.0",
+      "name": "implementing-attack-surface-management",
+      "skill_version": "1.0",
+      "source": "skill",
+      "symbol": "HIGH_RISK_TECHNOLOGIES"
+    }
+  ],
+  "schema_version": 1,
+  "weights": {
+    "apache": 3.0,
+    "coldfusion": 7.0,
+    "drupal": 5.0,
+    "exchange": 7.5,
+    "gitlab": 5.0,
+    "grafana": 4.0,
+    "iis": 4.0,
+    "jboss": 6.0,
+    "jenkins": 7.0,
+    "joomla": 5.5,
+    "kibana": 5.0,
+    "nginx": 2.0,
+    "phpmyadmin": 8.0,
+    "sharepoint": 6.0,
+    "solr": 6.0,
+    "struts": 8.0,
+    "tomcat": 5.0,
+    "weblogic": 7.0,
+    "wordpress": 6.0
+  }
+}

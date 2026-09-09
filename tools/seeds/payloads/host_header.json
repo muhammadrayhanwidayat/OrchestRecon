@@ -1,0 +1,83 @@
+{
+  "category": "host_header",
+  "entries": [
+    {
+      "payload": "Host: {{OOB_DOMAIN}}",
+      "kind": "header",
+      "technique": "host-override",
+      "indicators": ["{{OOB_DOMAIN}} reflected in body/links", "OOB interaction"],
+      "severity": "medium",
+      "confidence": "tentative",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "cwe": 644,
+      "tags": ["host-header"],
+      "provenance": [{"source": "curated", "ref": "PortSwigger - HTTP Host header attacks"}]
+    },
+    {
+      "payload": "X-Forwarded-Host: {{OOB_DOMAIN}}",
+      "kind": "header",
+      "technique": "x-forwarded-host",
+      "indicators": ["{{OOB_DOMAIN}} reflected", "OOB interaction"],
+      "severity": "medium",
+      "confidence": "tentative",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "cwe": 644,
+      "tags": ["host-header"],
+      "provenance": [{"source": "curated", "ref": "PortSwigger - HTTP Host header attacks"}]
+    },
+    {
+      "payload": "Host: {{TARGET}}\r\nX-Forwarded-Host: {{OOB_DOMAIN}}",
+      "kind": "header",
+      "technique": "duplicate-host",
+      "indicators": ["{{OOB_DOMAIN}} reflected"],
+      "severity": "medium",
+      "confidence": "tentative",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "cwe": 644,
+      "tags": ["host-header"],
+      "provenance": [{"source": "curated", "ref": "PortSwigger - duplicate Host headers"}]
+    },
+    {
+      "payload": "Host: {{TARGET}}:@{{OOB_DOMAIN}}",
+      "kind": "header",
+      "technique": "host-with-embedded-creds",
+      "indicators": ["{{OOB_DOMAIN}} reachable"],
+      "severity": "medium",
+      "confidence": "tentative",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "cwe": 644,
+      "tags": ["host-header"],
+      "provenance": [{"source": "curated", "ref": "PortSwigger - Host header parsing discrepancies"}]
+    },
+    {
+      "payload": "X-Forwarded-Host: {{OOB_DOMAIN}}  (against password-reset endpoint)",
+      "kind": "header",
+      "technique": "password-reset-poisoning",
+      "indicators": ["reset link host = {{OOB_DOMAIN}} (indicator only - do NOT trigger a real reset)"],
+      "severity": "high",
+      "confidence": "tentative",
+      "mode": "aggressive",
+      "owasp": "A05:2021",
+      "cwe": 640,
+      "tags": ["host-header", "password-reset"],
+      "provenance": [{"source": "curated", "ref": "PortSwigger - Password reset poisoning"}]
+    },
+    {
+      "payload": "X-Forwarded-Scheme: http",
+      "kind": "header",
+      "technique": "scheme-downgrade",
+      "indicators": ["redirect to http:// scheme"],
+      "severity": "low",
+      "confidence": "tentative",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "cwe": 644,
+      "tags": ["host-header"],
+      "provenance": [{"source": "curated", "ref": "PortSwigger - X-Forwarded-Scheme / cache poisoning"}]
+    }
+  ]
+}

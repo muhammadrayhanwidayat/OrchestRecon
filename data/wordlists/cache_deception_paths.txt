@@ -1,0 +1,4 @@
+/account/profile.css
+/api/user.js
+/dashboard/nonexistent.css
+/settings.png

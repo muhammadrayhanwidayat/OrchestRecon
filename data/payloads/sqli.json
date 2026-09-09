@@ -1,0 +1,258 @@
+{
+  "category": "sqli",
+  "entries": [
+    {
+      "category": "sqli",
+      "confidence": "tentative",
+      "cwe": 89,
+      "id": "sqli-generic",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "' OR '1'='1",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "SQL_PAYLOADS"
+        },
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-soap-web-service-security-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "sqli_payloads"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "generic"
+    },
+    {
+      "category": "sqli",
+      "confidence": "tentative",
+      "cwe": 89,
+      "id": "sqli-generic-2",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "' OR 1=1--",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "SQL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "generic"
+    },
+    {
+      "category": "sqli",
+      "confidence": "tentative",
+      "cwe": 89,
+      "id": "sqli-generic-3",
+      "indicators": [],
+      "kind": "query",
+      "mode": "aggressive",
+      "owasp": "API8:2023",
+      "payload": "'; DROP TABLE users;--",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "SQL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "generic"
+    },
+    {
+      "category": "sqli",
+      "confidence": "tentative",
+      "cwe": 89,
+      "id": "sqli-generic-4",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "' UNION SELECT NULL,NULL--",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "SQL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "generic"
+    },
+    {
+      "category": "sqli",
+      "confidence": "tentative",
+      "cwe": 89,
+      "id": "sqli-generic-5",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "1' AND SLEEP(5)--",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "SQL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "generic"
+    },
+    {
+      "category": "sqli",
+      "confidence": "tentative",
+      "cwe": 89,
+      "id": "sqli-generic-6",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "admin'--",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "SQL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "generic"
+    },
+    {
+      "category": "sqli",
+      "confidence": "tentative",
+      "cwe": 89,
+      "id": "sqli-generic-7",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "' OR ''='",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "SQL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "generic"
+    },
+    {
+      "category": "sqli",
+      "confidence": "tentative",
+      "cwe": 89,
+      "id": "sqli-soap-body-2",
+      "indicators": [],
+      "kind": "xml_body",
+      "mode": "aggressive",
+      "owasp": "A03:2021",
+      "payload": "1; DROP TABLE users--",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-soap-web-service-security-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "sqli_payloads"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "soap-body"
+    },
+    {
+      "category": "sqli",
+      "confidence": "tentative",
+      "cwe": 89,
+      "id": "sqli-soap-body-3",
+      "indicators": [],
+      "kind": "xml_body",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "' UNION SELECT NULL--",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-soap-web-service-security-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "sqli_payloads"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "soap-body"
+    },
+    {
+      "category": "sqli",
+      "confidence": "tentative",
+      "cwe": 89,
+      "id": "sqli-soap-body-4",
+      "indicators": [],
+      "kind": "xml_body",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "admin'/*",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-soap-web-service-security-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "sqli_payloads"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "soap-body"
+    }
+  ],
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "schema_version": 1
+}

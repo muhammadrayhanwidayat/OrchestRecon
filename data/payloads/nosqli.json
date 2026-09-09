@@ -1,0 +1,370 @@
+{
+  "category": "nosqli",
+  "entries": [
+    {
+      "category": "nosqli",
+      "confidence": "tentative",
+      "cwe": 89,
+      "id": "nosqli-operator",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "{\"$gt\":\"\"}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "NOSQL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "operator"
+    },
+    {
+      "category": "nosqli",
+      "confidence": "tentative",
+      "cwe": 943,
+      "id": "nosqli-operator-10",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "{\"$or\": [{\"a\": 1}, {\"b\": 1}]}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "NOSQL_PAYLOADS_JSON"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "operator"
+    },
+    {
+      "category": "nosqli",
+      "confidence": "tentative",
+      "cwe": 89,
+      "id": "nosqli-operator-2",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "{\"$ne\":\"\"}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "NOSQL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "operator"
+    },
+    {
+      "category": "nosqli",
+      "confidence": "tentative",
+      "cwe": 89,
+      "id": "nosqli-operator-3",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "{\"$regex\":\".*\"}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "NOSQL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "operator"
+    },
+    {
+      "category": "nosqli",
+      "confidence": "tentative",
+      "cwe": 89,
+      "id": "nosqli-operator-4",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "aggressive",
+      "owasp": "API8:2023",
+      "payload": "{\"$where\":\"sleep(5000)\"}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "NOSQL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "operator"
+    },
+    {
+      "category": "nosqli",
+      "confidence": "tentative",
+      "cwe": 943,
+      "id": "nosqli-operator-5",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "{\"$ne\": \"\"}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "NOSQL_PAYLOADS_JSON"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "operator"
+    },
+    {
+      "category": "nosqli",
+      "confidence": "tentative",
+      "cwe": 943,
+      "id": "nosqli-operator-6",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "{\"$gt\": \"\"}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "NOSQL_PAYLOADS_JSON"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "operator"
+    },
+    {
+      "category": "nosqli",
+      "confidence": "tentative",
+      "cwe": 943,
+      "id": "nosqli-operator-7",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "{\"$regex\": \".*\"}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "NOSQL_PAYLOADS_JSON"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "operator"
+    },
+    {
+      "category": "nosqli",
+      "confidence": "tentative",
+      "cwe": 943,
+      "id": "nosqli-operator-8",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "{\"$exists\": true}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "NOSQL_PAYLOADS_JSON"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "operator"
+    },
+    {
+      "category": "nosqli",
+      "confidence": "tentative",
+      "cwe": 943,
+      "id": "nosqli-operator-9",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "{\"$where\": \"1==1\"}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "NOSQL_PAYLOADS_JSON"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "operator"
+    },
+    {
+      "category": "nosqli",
+      "confidence": "tentative",
+      "cwe": 943,
+      "id": "nosqli-query-operator",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "[$ne]=",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "NOSQL_PAYLOADS_GET"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "query-operator"
+    },
+    {
+      "category": "nosqli",
+      "confidence": "tentative",
+      "cwe": 943,
+      "id": "nosqli-query-operator-2",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "[$gt]=",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "NOSQL_PAYLOADS_GET"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "query-operator"
+    },
+    {
+      "category": "nosqli",
+      "confidence": "tentative",
+      "cwe": 943,
+      "id": "nosqli-query-operator-3",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "[$regex]=.*",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "NOSQL_PAYLOADS_GET"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "query-operator"
+    },
+    {
+      "category": "nosqli",
+      "confidence": "tentative",
+      "cwe": 943,
+      "id": "nosqli-query-operator-4",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "[$exists]=true",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "NOSQL_PAYLOADS_GET"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "query-operator"
+    },
+    {
+      "category": "nosqli",
+      "confidence": "tentative",
+      "cwe": 943,
+      "id": "nosqli-query-operator-5",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A03:2021",
+      "payload": "[$nin][]=impossible",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "NOSQL_PAYLOADS_GET"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "query-operator"
+    }
+  ],
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "schema_version": 1
+}

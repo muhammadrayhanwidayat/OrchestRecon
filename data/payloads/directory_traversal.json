@@ -1,0 +1,394 @@
+{
+  "category": "directory_traversal",
+  "entries": [
+    {
+      "category": "directory_traversal",
+      "confidence": "tentative",
+      "cwe": 22,
+      "id": "directory-traversal-path",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "../../../etc/passwd",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "TRAVERSAL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "path"
+    },
+    {
+      "category": "directory_traversal",
+      "confidence": "tentative",
+      "cwe": 22,
+      "id": "directory-traversal-path-10",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "....\\....\\....\\etc\\passwd",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "TRAVERSAL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "path"
+    },
+    {
+      "category": "directory_traversal",
+      "confidence": "tentative",
+      "cwe": 22,
+      "id": "directory-traversal-path-11",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "..%5c..%5c..%5cwindows%5cwin.ini",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "TRAVERSAL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "path"
+    },
+    {
+      "category": "directory_traversal",
+      "confidence": "tentative",
+      "cwe": 22,
+      "id": "directory-traversal-path-12",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "/proc/self/environ",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "TRAVERSAL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "path"
+    },
+    {
+      "category": "directory_traversal",
+      "confidence": "tentative",
+      "cwe": 22,
+      "id": "directory-traversal-path-13",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "/etc/shadow",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "TRAVERSAL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "path"
+    },
+    {
+      "category": "directory_traversal",
+      "confidence": "tentative",
+      "cwe": 22,
+      "id": "directory-traversal-path-14",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "C:\\Windows\\System32\\drivers\\etc\\hosts",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "TRAVERSAL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "path"
+    },
+    {
+      "category": "directory_traversal",
+      "confidence": "tentative",
+      "cwe": 22,
+      "id": "directory-traversal-path-15",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "..././..././..././etc/passwd",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "TRAVERSAL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "path"
+    },
+    {
+      "category": "directory_traversal",
+      "confidence": "tentative",
+      "cwe": 22,
+      "id": "directory-traversal-path-16",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "..;/..;/..;/etc/passwd",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "TRAVERSAL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "path"
+    },
+    {
+      "category": "directory_traversal",
+      "confidence": "tentative",
+      "cwe": 22,
+      "id": "directory-traversal-path-2",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "..\\..\\..\\windows\\win.ini",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "TRAVERSAL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "path"
+    },
+    {
+      "category": "directory_traversal",
+      "confidence": "tentative",
+      "cwe": 22,
+      "id": "directory-traversal-path-3",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "....//....//....//etc/passwd",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "TRAVERSAL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "path"
+    },
+    {
+      "category": "directory_traversal",
+      "confidence": "tentative",
+      "cwe": 22,
+      "id": "directory-traversal-path-4",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "..%2f..%2f..%2fetc%2fpasswd",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "TRAVERSAL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "path"
+    },
+    {
+      "category": "directory_traversal",
+      "confidence": "tentative",
+      "cwe": 22,
+      "id": "directory-traversal-path-5",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "%2e%2e/%2e%2e/%2e%2e/etc/passwd",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "TRAVERSAL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "path"
+    },
+    {
+      "category": "directory_traversal",
+      "confidence": "tentative",
+      "cwe": 22,
+      "id": "directory-traversal-path-6",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "..%252f..%252f..%252fetc%252fpasswd",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "TRAVERSAL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "path"
+    },
+    {
+      "category": "directory_traversal",
+      "confidence": "tentative",
+      "cwe": 22,
+      "id": "directory-traversal-path-7",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "..%c0%af..%c0%af..%c0%afetc/passwd",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "TRAVERSAL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "path"
+    },
+    {
+      "category": "directory_traversal",
+      "confidence": "tentative",
+      "cwe": 22,
+      "id": "directory-traversal-path-8",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "/etc/passwd",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "TRAVERSAL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "path"
+    },
+    {
+      "category": "directory_traversal",
+      "confidence": "tentative",
+      "cwe": 22,
+      "id": "directory-traversal-path-9",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "\\..\\..\\..\\..\\windows\\win.ini",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "TRAVERSAL_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "path"
+    }
+  ],
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "schema_version": 1
+}

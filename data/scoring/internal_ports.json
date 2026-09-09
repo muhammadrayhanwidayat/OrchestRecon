@@ -1,0 +1,25 @@
+{
+  "ports": [
+    22,
+    80,
+    443,
+    3306,
+    5432,
+    6379,
+    8080,
+    8443,
+    9200,
+    27017
+  ],
+  "provenance": [
+    {
+      "file": "scripts/agent.py",
+      "license": "Apache-2.0",
+      "name": "performing-ssrf-vulnerability-exploitation",
+      "skill_version": "1.0",
+      "source": "skill",
+      "symbol": "INTERNAL_SCAN_PORTS"
+    }
+  ],
+  "schema_version": 1
+}

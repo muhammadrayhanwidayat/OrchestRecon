@@ -1,0 +1,11 @@
+{
+  "kind": "db_errors",
+  "entries": [
+    {"dbms": "mysql", "pattern": "SQL syntax.*MySQL|check the manual that corresponds to your (MySQL|MariaDB)|MySqlException|valid MySQL result|com\\.mysql\\.jdbc", "confidence": "firm"},
+    {"dbms": "postgresql", "pattern": "PostgreSQL.*ERROR|pg_query\\(\\)|PSQLException|Npgsql\\.|syntax error at or near", "confidence": "firm"},
+    {"dbms": "mssql", "pattern": "Unclosed quotation mark after the character string|Microsoft SQL Server|System\\.Data\\.SqlClient|SQLServerException|Incorrect syntax near", "confidence": "firm"},
+    {"dbms": "oracle", "pattern": "ORA-[0-9]{5}|Oracle error|quoted string not properly terminated|SQL command not properly ended", "confidence": "firm"},
+    {"dbms": "sqlite", "pattern": "SQLite/JDBCDriver|SQLite\\.Exception|System\\.Data\\.SQLite\\.SQLiteException|unrecognized token:|SQL(?:ite)? error:? near|near \\\"[^\\\"]*\\\": syntax error|no such column", "confidence": "firm"},
+    {"dbms": "generic", "pattern": "SQLSTATE\\[|java\\.sql\\.SQLException|SQL syntax error|Warning:.*(?:mysqli|pg_|sqlite3?)_|Dynamic SQL Error|Unexpected end of command", "confidence": "tentative"}
+  ]
+}
