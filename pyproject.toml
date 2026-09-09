@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "OrchestRecon"
+version = "3.0.0"
+description = "Automated web & API recon / bug-hunting pipeline"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "leosycthe" }]
+keywords = ["recon", "bug-bounty", "web-security", "api-security", "pentest"]
+dependencies = [
+    "requests>=2.31",
+    "colorama>=0.4.6",
+    "python-dotenv>=1.0",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "pytest-mock>=3.14",
+    "responses>=0.25",
+    "jsonschema>=4.20",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+OrchestRecon = "main:main"
+
+[project.urls]
+Homepage = "https://github.com/leosycthe/otomasibughunting"
+
+[tool.setuptools]
+py-modules = ["main"]
+
+[tool.setuptools.packages.find]
+include = ["orchestrecon*", "modules*"]
+
+[tool.setuptools.package-data]
+"*" = ["data/**/*", "docs/methodology.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning"]
+markers = ["slow: in-process pipeline test (~30s); run with `pytest -m slow`"]
