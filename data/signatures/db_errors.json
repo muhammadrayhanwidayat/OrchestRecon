@@ -1,0 +1,555 @@
+{
+  "entries": [
+    {
+      "confidence": "firm",
+      "dbms": "command",
+      "pattern": "/bin/",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "ERROR_SIGNATURES"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "command",
+      "pattern": "bash:",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "ERROR_SIGNATURES"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "command",
+      "pattern": "command not found",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "ERROR_SIGNATURES"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "command",
+      "pattern": "sh:",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "ERROR_SIGNATURES"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "command",
+      "pattern": "uid=",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "ERROR_SIGNATURES"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "generic",
+      "pattern": "Microsoft OLE DB",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-soap-web-service-security-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "sql_errors"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "generic",
+      "pattern": "ORA-",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-soap-web-service-security-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "sql_errors"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "generic",
+      "pattern": "PostgreSQL",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-soap-web-service-security-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "sql_errors"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "generic",
+      "pattern": "SQL syntax",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-soap-web-service-security-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "sql_errors"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "generic",
+      "pattern": "SQLSTATE",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-soap-web-service-security-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "sql_errors"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "generic",
+      "pattern": "Unclosed quotation",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-soap-web-service-security-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "sql_errors"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "mongodb",
+      "pattern": "bson",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "ERROR_INDICATORS"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "mongodb",
+      "pattern": "cannot read property",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "ERROR_INDICATORS"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "mongodb",
+      "pattern": "cast to objectid",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "ERROR_INDICATORS"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "mongodb",
+      "pattern": "json parse error",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "ERROR_INDICATORS"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "mongodb",
+      "pattern": "mongodb",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "ERROR_INDICATORS"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "mongodb",
+      "pattern": "mongoerror",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "ERROR_INDICATORS"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "mongodb",
+      "pattern": "objectid",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "ERROR_INDICATORS"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "mongodb",
+      "pattern": "syntaxerror",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "ERROR_INDICATORS"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "mongodb",
+      "pattern": "unexpected token",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-nosql-injection-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "ERROR_INDICATORS"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "mssql",
+      "pattern": "Unclosed quotation mark after the character string|Microsoft SQL Server|System\\.Data\\.SqlClient|SQLServerException|Incorrect syntax near",
+      "provenance": [
+        {
+          "ref": "seeds/db_errors.json",
+          "source": "curated"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "mysql",
+      "pattern": "SQL syntax.*MySQL|check the manual that corresponds to your (MySQL|MariaDB)|MySqlException|valid MySQL result|com\\.mysql\\.jdbc",
+      "provenance": [
+        {
+          "ref": "seeds/db_errors.json",
+          "source": "curated"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "nosql",
+      "pattern": "bson",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "ERROR_SIGNATURES"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "nosql",
+      "pattern": "json parse error",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "ERROR_SIGNATURES"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "nosql",
+      "pattern": "mongodb",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "ERROR_SIGNATURES"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "nosql",
+      "pattern": "mongoerror",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "ERROR_SIGNATURES"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "oracle",
+      "pattern": "ORA-[0-9]{5}|Oracle error|quoted string not properly terminated|SQL command not properly ended",
+      "provenance": [
+        {
+          "ref": "seeds/db_errors.json",
+          "source": "curated"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "postgresql",
+      "pattern": "PostgreSQL.*ERROR|pg_query\\(\\)|PSQLException|Npgsql\\.|syntax error at or near",
+      "provenance": [
+        {
+          "ref": "seeds/db_errors.json",
+          "source": "curated"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "sql",
+      "pattern": "mssql",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "ERROR_SIGNATURES"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "sql",
+      "pattern": "mysql",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "ERROR_SIGNATURES"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "sql",
+      "pattern": "ora-",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "ERROR_SIGNATURES"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "sql",
+      "pattern": "postgresql",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "ERROR_SIGNATURES"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "sql",
+      "pattern": "quoted string not properly terminated",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "ERROR_SIGNATURES"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "sql",
+      "pattern": "sql syntax",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "ERROR_SIGNATURES"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "sql",
+      "pattern": "sqlite",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "ERROR_SIGNATURES"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "sql",
+      "pattern": "unclosed quotation",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "ERROR_SIGNATURES"
+        }
+      ]
+    },
+    {
+      "confidence": "firm",
+      "dbms": "sqlite",
+      "pattern": "SQLite/JDBCDriver|SQLite\\.Exception|System\\.Data\\.SQLite\\.SQLiteException|unrecognized token:|SQL(?:ite)? error:? near|near \\\"[^\\\"]*\\\": syntax error|no such column",
+      "provenance": [
+        {
+          "ref": "seeds/db_errors.json",
+          "source": "curated"
+        }
+      ]
+    },
+    {
+      "confidence": "tentative",
+      "dbms": "generic",
+      "pattern": "SQLSTATE\\[|java\\.sql\\.SQLException|SQL syntax error|Warning:.*(?:mysqli|pg_|sqlite3?)_|Dynamic SQL Error|Unexpected end of command",
+      "provenance": [
+        {
+          "ref": "seeds/db_errors.json",
+          "source": "curated"
+        }
+      ]
+    }
+  ],
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "schema_version": 1
+}

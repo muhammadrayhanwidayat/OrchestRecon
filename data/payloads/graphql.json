@@ -1,0 +1,180 @@
+{
+  "category": "graphql",
+  "entries": [
+    {
+      "category": "graphql",
+      "confidence": "tentative",
+      "cwe": 400,
+      "id": "graphql-batch",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "{\"query\": \"{ __typename }\"}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-graphql-security-assessment",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "batch"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "batch"
+    },
+    {
+      "category": "graphql",
+      "confidence": "tentative",
+      "cwe": 770,
+      "id": "graphql-batch-4",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "API4:2023",
+      "payload": "[{\"query\":\"{__typename}\"},{\"query\":\"{__typename}\"},{\"query\":\"{__typename}\"}]",
+      "provenance": [
+        {
+          "ref": "HackTricks GraphQL - batching brute force",
+          "source": "curated"
+        }
+      ],
+      "severity": "medium",
+      "tags": [
+        "batching",
+        "graphql",
+        "rate-limit-bypass"
+      ],
+      "technique": "batch"
+    },
+    {
+      "category": "graphql",
+      "confidence": "tentative",
+      "cwe": 770,
+      "id": "graphql-deep-nesting-dos",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "aggressive",
+      "owasp": "API4:2023",
+      "payload": "{\"query\":\"query { user(id: 1) { name friends { name friends { name friends { name friends { name } } } } } }\"}",
+      "provenance": [
+        {
+          "ref": "PortSwigger - Bypassing GraphQL introspection defences / DoS",
+          "source": "curated"
+        }
+      ],
+      "severity": "high",
+      "tags": [
+        "dos",
+        "graphql"
+      ],
+      "technique": "deep-nesting-dos"
+    },
+    {
+      "category": "graphql",
+      "confidence": "tentative",
+      "cwe": 400,
+      "id": "graphql-directive-overload",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "API4:2023",
+      "payload": "{\"query\":\"query { __typename @a @a @a @a @a @a @a @a @a @a }\"}",
+      "provenance": [
+        {
+          "ref": "OWASP API Security Top 10 - API4 Unrestricted Resource Consumption",
+          "source": "curated"
+        }
+      ],
+      "severity": "medium",
+      "tags": [
+        "dos",
+        "graphql",
+        "rate-limit"
+      ],
+      "technique": "directive-overload"
+    },
+    {
+      "category": "graphql",
+      "confidence": "firm",
+      "cwe": 200,
+      "id": "graphql-field-enumeration",
+      "indicators": [
+        "fields"
+      ],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "{\"query\":\"{ __type(name:\\\"Query\\\") { name fields { name } } }\"}",
+      "provenance": [
+        {
+          "ref": "graphql.org introspection",
+          "source": "curated"
+        }
+      ],
+      "severity": "low",
+      "tags": [
+        "graphql"
+      ],
+      "technique": "field-enumeration"
+    },
+    {
+      "category": "graphql",
+      "confidence": "firm",
+      "cwe": 200,
+      "id": "graphql-introspection",
+      "indicators": [
+        "\"types\"",
+        "__schema",
+        "queryType"
+      ],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "{\"query\":\"query IntrospectionQuery { __schema { queryType { name } mutationType { name } subscriptionType { name } types { ...FullType } directives { name locations args { ...InputValue } } } } fragment FullType on __Type { kind name description fields(includeDeprecated: true) { name description args { ...InputValue } type { ...TypeRef } isDeprecated deprecationReason } inputFields { ...InputValue } interfaces { ...TypeRef } enumValues(includeDeprecated: true) { name description isDeprecated deprecationReason } possibleTypes { ...TypeRef } } fragment InputValue on __InputValue { name description type { ...TypeRef } defaultValue } fragment TypeRef on __Type { kind name ofType { kind name ofType { kind name ofType { kind name } } } }\"}",
+      "provenance": [
+        {
+          "ref": "graphql.org/learn/introspection; PortSwigger GraphQL API vulnerabilities",
+          "source": "curated"
+        }
+      ],
+      "severity": "medium",
+      "tags": [
+        "graphql",
+        "schema-disclosure"
+      ],
+      "technique": "introspection"
+    },
+    {
+      "category": "graphql",
+      "confidence": "firm",
+      "cwe": 200,
+      "id": "graphql-introspection-probe",
+      "indicators": [
+        "queryType"
+      ],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "{\"query\":\"{__schema{queryType{name}}}\"}",
+      "provenance": [
+        {
+          "ref": "PortSwigger GraphQL API vulnerabilities",
+          "source": "curated"
+        }
+      ],
+      "severity": "low",
+      "tags": [
+        "graphql"
+      ],
+      "technique": "introspection-probe"
+    }
+  ],
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "schema_version": 1
+}

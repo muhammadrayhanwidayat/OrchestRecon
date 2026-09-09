@@ -1,0 +1,370 @@
+{
+  "category": "open_redirect",
+  "entries": [
+    {
+      "category": "open_redirect",
+      "confidence": "tentative",
+      "cwe": 601,
+      "id": "open-redirect-bypass",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "https://evil.com",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-for-open-redirect-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "BYPASS_PAYLOADS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "bypass"
+    },
+    {
+      "category": "open_redirect",
+      "confidence": "tentative",
+      "cwe": 601,
+      "id": "open-redirect-bypass-10",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "https://evil%2Ecom",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-for-open-redirect-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "BYPASS_PAYLOADS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "bypass"
+    },
+    {
+      "category": "open_redirect",
+      "confidence": "tentative",
+      "cwe": 601,
+      "id": "open-redirect-bypass-11",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "//evil.com/%2f%2e%2e",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-for-open-redirect-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "BYPASS_PAYLOADS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "bypass"
+    },
+    {
+      "category": "open_redirect",
+      "confidence": "tentative",
+      "cwe": 601,
+      "id": "open-redirect-bypass-12",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "/%0d/evil.com",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-for-open-redirect-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "BYPASS_PAYLOADS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "bypass"
+    },
+    {
+      "category": "open_redirect",
+      "confidence": "tentative",
+      "cwe": 601,
+      "id": "open-redirect-bypass-13",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "https:evil.com",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-for-open-redirect-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "BYPASS_PAYLOADS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "bypass"
+    },
+    {
+      "category": "open_redirect",
+      "confidence": "tentative",
+      "cwe": 601,
+      "id": "open-redirect-bypass-14",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "javascript:alert(1)",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-for-open-redirect-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "BYPASS_PAYLOADS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "bypass"
+    },
+    {
+      "category": "open_redirect",
+      "confidence": "tentative",
+      "cwe": 601,
+      "id": "open-redirect-bypass-15",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "data:text/html,<h1>redirect</h1>",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-for-open-redirect-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "BYPASS_PAYLOADS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "bypass"
+    },
+    {
+      "category": "open_redirect",
+      "confidence": "tentative",
+      "cwe": 601,
+      "id": "open-redirect-bypass-2",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "//evil.com",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-for-open-redirect-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "BYPASS_PAYLOADS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "bypass"
+    },
+    {
+      "category": "open_redirect",
+      "confidence": "tentative",
+      "cwe": 601,
+      "id": "open-redirect-bypass-3",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "/\\evil.com",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-for-open-redirect-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "BYPASS_PAYLOADS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "bypass"
+    },
+    {
+      "category": "open_redirect",
+      "confidence": "tentative",
+      "cwe": 601,
+      "id": "open-redirect-bypass-4",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "https://evil.com%2f%2f",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-for-open-redirect-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "BYPASS_PAYLOADS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "bypass"
+    },
+    {
+      "category": "open_redirect",
+      "confidence": "tentative",
+      "cwe": 601,
+      "id": "open-redirect-bypass-5",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "https://target.com@evil.com",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-for-open-redirect-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "BYPASS_PAYLOADS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "bypass"
+    },
+    {
+      "category": "open_redirect",
+      "confidence": "tentative",
+      "cwe": 601,
+      "id": "open-redirect-bypass-6",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "https://target.com.evil.com",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-for-open-redirect-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "BYPASS_PAYLOADS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "bypass"
+    },
+    {
+      "category": "open_redirect",
+      "confidence": "tentative",
+      "cwe": 601,
+      "id": "open-redirect-bypass-7",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "https://evil.com#target.com",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-for-open-redirect-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "BYPASS_PAYLOADS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "bypass"
+    },
+    {
+      "category": "open_redirect",
+      "confidence": "tentative",
+      "cwe": 601,
+      "id": "open-redirect-bypass-8",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "https://evil.com?.target.com",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-for-open-redirect-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "BYPASS_PAYLOADS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "bypass"
+    },
+    {
+      "category": "open_redirect",
+      "confidence": "tentative",
+      "cwe": 601,
+      "id": "open-redirect-bypass-9",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A01:2021",
+      "payload": "https://evil.com/target.com",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-for-open-redirect-vulnerabilities",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "BYPASS_PAYLOADS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "bypass"
+    }
+  ],
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "schema_version": 1
+}

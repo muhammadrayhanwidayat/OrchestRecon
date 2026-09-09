@@ -1,0 +1,135 @@
+{
+  "entries": [
+    {
+      "indicator": "[extensions]",
+      "os": "windows",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "WINDOWS_INDICATORS"
+        }
+      ]
+    },
+    {
+      "indicator": "[fonts]",
+      "os": "windows",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "WINDOWS_INDICATORS"
+        }
+      ]
+    },
+    {
+      "indicator": "[mci extensions]",
+      "os": "windows",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "WINDOWS_INDICATORS"
+        }
+      ]
+    },
+    {
+      "indicator": "bin:x:",
+      "os": "linux",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "LINUX_INDICATORS"
+        }
+      ]
+    },
+    {
+      "indicator": "daemon:",
+      "os": "linux",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "LINUX_INDICATORS"
+        }
+      ]
+    },
+    {
+      "indicator": "for 16-bit",
+      "os": "windows",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "WINDOWS_INDICATORS"
+        }
+      ]
+    },
+    {
+      "indicator": "nobody:",
+      "os": "linux",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "LINUX_INDICATORS"
+        }
+      ]
+    },
+    {
+      "indicator": "root:*:",
+      "os": "linux",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "LINUX_INDICATORS"
+        }
+      ]
+    },
+    {
+      "indicator": "root:x:",
+      "os": "linux",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-directory-traversal-testing",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "LINUX_INDICATORS"
+        }
+      ]
+    }
+  ],
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "schema_version": 1
+}

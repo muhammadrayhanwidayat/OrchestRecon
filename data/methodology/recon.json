@@ -1,0 +1,450 @@
+{
+  "domain": "recon",
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "schema_version": 1,
+  "sections": [
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/recon - snippet enum web.md#edit-hosts-file",
+            "source": "vault"
+          },
+          "text_en": "Windows: `C:\\Windows\\System32\\drivers\\etc\\hosts`",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/recon - snippet enum web.md#edit-hosts-file",
+            "source": "vault"
+          },
+          "text_en": "Linux: `/etc/hosts`",
+          "text_id": ""
+        }
+      ],
+      "id": "recon-recon-snippet-enum-web-edit-hosts-file",
+      "source": {
+        "ref": "vault:my learning/recon - snippet enum web.md#edit-hosts-file",
+        "source": "vault"
+      },
+      "title_en": "Edit hosts file",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#bekerja-dengan-modul-yang-terinstal",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "`modules search`untuk mendapatkan daftar semua modul yang terpasang"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#bekerja-dengan-modul-yang-terinstal",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "`modules load MODULE`untuk memuat modul tertentu ke memori"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#bekerja-dengan-modul-yang-terinstal",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "`options list`untuk mencantumkan opsi yang dapat kita atur untuk modul yang dimuat."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#bekerja-dengan-modul-yang-terinstal",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "`options set <option> <value>`untuk menetapkan nilai opsi."
+        }
+      ],
+      "id": "recon-red-team-recon-bekerja-dengan-modul-yang-terinstal",
+      "source": {
+        "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#bekerja-dengan-modul-yang-terinstal",
+        "source": "vault"
+      },
+      "title_en": "",
+      "title_id": "Bekerja dengan Modul yang Terinstal"
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#kunci",
+            "source": "vault"
+          },
+          "text_en": "`keys list`mencantumkan kunci",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#kunci",
+            "source": "vault"
+          },
+          "text_en": "`keys add KEY_NAME KEY_VALUE`menambahkan kunci",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#kunci",
+            "source": "vault"
+          },
+          "text_en": "`keys remove KEY_NAME`menghapus kunci",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#kunci",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "`modules load MODULE`memuat modul yang terpasang"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#kunci",
+            "source": "vault"
+          },
+          "text_en": "`CTRL + C`membongkar modul.",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#kunci",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "`info`untuk meninjau info modul yang dimuat."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#kunci",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "`options list`mencantumkan pilihan yang tersedia untuk modul yang dipilih."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#kunci",
+            "source": "vault"
+          },
+          "text_en": "`options set NAME VALUE`",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#kunci",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "`run`untuk mengeksekusi modul yang dimuat."
+        }
+      ],
+      "id": "recon-red-team-recon-kunci",
+      "source": {
+        "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#kunci",
+        "source": "vault"
+      },
+      "title_en": "Kunci",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#maltego",
+            "source": "vault"
+          },
+          "text_en": "Transformasi Standar",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#maltego",
+            "source": "vault"
+          },
+          "text_en": "Selesaikan ke IP",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#maltego",
+            "source": "vault"
+          },
+          "text_en": "Ke Alamat IP (DNS)",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#maltego",
+            "source": "vault"
+          },
+          "text_en": "Ke Nama DNS dari DNS pasif (Robtex)",
+          "text_id": ""
+        }
+      ],
+      "id": "recon-red-team-recon-maltego",
+      "source": {
+        "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#maltego",
+        "source": "vault"
+      },
+      "title_en": "Maltego",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#pasar-recon-ng",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "`marketplace search KEYWORD`untuk mencari modul yang tersedia dengan _kata kunci_."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#pasar-recon-ng",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "`marketplace info MODULE`untuk memberikan informasi tentang modul yang dimaksud."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#pasar-recon-ng",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "`marketplace install MODULE`untuk memasang modul yang ditentukan ke Recon-ng."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#pasar-recon-ng",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "`marketplace remove MODULE`untuk menghapus instalasi modul yang ditentukan."
+        }
+      ],
+      "id": "recon-red-team-recon-pasar-recon-ng",
+      "source": {
+        "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#pasar-recon-ng",
+        "source": "vault"
+      },
+      "title_en": "Pasar Recon-ng",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#recon-ng",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Buat ruang kerja untuk proyek kamu"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#recon-ng",
+            "source": "vault"
+          },
+          "text_en": "Masukkan informasi awal ke dalam database",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#recon-ng",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Cari modul di marketplace dan pelajari sebelum menginstalnya"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#recon-ng",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Daftar modul yang terpasang dan muat satu"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#recon-ng",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Jalankan modul yang dimuat"
+        }
+      ],
+      "id": "recon-red-team-recon-recon-ng",
+      "source": {
+        "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#recon-ng",
+        "source": "vault"
+      },
+      "title_en": "Recon-ng",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#red-team-recon-osint",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Dokumen untuk penggunaan internal perusahaan"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#red-team-recon-osint",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Lembar kerja rahasia dengan nama pengguna, alamat email, dan bahkan kata sandi"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#red-team-recon-osint",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "File yang berisi nama pengguna"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#red-team-recon-osint",
+            "source": "vault"
+          },
+          "text_en": "Direktori sensitif",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#red-team-recon-osint",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Nomor versi layanan (beberapa di antaranya mungkin rentan dan belum ditambal)"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#red-team-recon-osint",
+            "source": "vault"
+          },
+          "text_en": "Pesan kesalahan",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#red-team-recon-osint",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "**File yang Berisi Nama Pengguna**"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#red-team-recon-osint",
+            "source": "vault"
+          },
+          "text_en": "**Direktori Sensitif**",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#red-team-recon-osint",
+            "source": "vault"
+          },
+          "text_en": "**Deteksi Server Web**",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#red-team-recon-osint",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "**File yang Rentan**"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#red-team-recon-osint",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "**Server yang Rentan**"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#red-team-recon-osint",
+            "source": "vault"
+          },
+          "text_en": "**Pesan Kesalahan**",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#red-team-recon-osint",
+            "source": "vault"
+          },
+          "text_en": "Media Sosial",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#red-team-recon-osint",
+            "source": "vault"
+          },
+          "text_en": "Iklan pekerjaan",
+          "text_id": ""
+        }
+      ],
+      "id": "recon-red-team-recon-red-team-recon-osint",
+      "source": {
+        "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#red-team-recon-osint",
+        "source": "vault"
+      },
+      "title_en": "Red Team Recon (OSINT)",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#terkait-whois-dan-dns",
+            "source": "vault"
+          },
+          "text_en": "[LihatDNS.info](https://viewdns.info/)",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#terkait-whois-dan-dns",
+            "source": "vault"
+          },
+          "text_en": "[Platform Intelijen Ancaman](https://threatintelligenceplatform.com/)",
+          "text_id": ""
+        }
+      ],
+      "id": "recon-red-team-recon-terkait-whois-dan-dns",
+      "source": {
+        "ref": "vault:my learning/RedTeaming/initial access/red team recon.md#terkait-whois-dan-dns",
+        "source": "vault"
+      },
+      "title_en": "",
+      "title_id": "Terkait WHOIS dan DNS"
+    }
+  ]
+}

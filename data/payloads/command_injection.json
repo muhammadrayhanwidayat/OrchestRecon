@@ -1,0 +1,154 @@
+{
+  "category": "command_injection",
+  "entries": [
+    {
+      "category": "command_injection",
+      "confidence": "tentative",
+      "cwe": 78,
+      "id": "command-injection-generic",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "; id",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "COMMAND_INJECTION_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "generic"
+    },
+    {
+      "category": "command_injection",
+      "confidence": "tentative",
+      "cwe": 78,
+      "id": "command-injection-generic-2",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "| whoami",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "COMMAND_INJECTION_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "generic"
+    },
+    {
+      "category": "command_injection",
+      "confidence": "tentative",
+      "cwe": 78,
+      "id": "command-injection-generic-3",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "$(id)",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "COMMAND_INJECTION_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "generic"
+    },
+    {
+      "category": "command_injection",
+      "confidence": "tentative",
+      "cwe": 78,
+      "id": "command-injection-generic-4",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "`id`",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "COMMAND_INJECTION_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "generic"
+    },
+    {
+      "category": "command_injection",
+      "confidence": "tentative",
+      "cwe": 78,
+      "id": "command-injection-generic-5",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "; sleep 5",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "COMMAND_INJECTION_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "generic"
+    },
+    {
+      "category": "command_injection",
+      "confidence": "tentative",
+      "cwe": 78,
+      "id": "command-injection-generic-6",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "API8:2023",
+      "payload": "| sleep 5",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-api-injection-vulnerabilities",
+          "skill_version": "1.0.0",
+          "source": "skill",
+          "symbol": "COMMAND_INJECTION_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "generic"
+    }
+  ],
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "schema_version": 1
+}

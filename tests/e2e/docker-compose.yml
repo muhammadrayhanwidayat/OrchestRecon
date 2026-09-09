@@ -1,0 +1,38 @@
+# Local, isolated vulnerable targets for OrchestRecon e2e tests.
+# `docker compose up -d` then run tests/e2e/run.sh.  Nothing here is safe to expose.
+name: orchestrecon-e2e
+
+services:
+  vulnapp:
+    build: ./vulnapp
+    ports:
+      - "127.0.0.1:8000:8000"
+
+  juiceshop:
+    image: bkimminich/juice-shop:v17.1.1
+    ports:
+      - "127.0.0.1:3000:3000"
+
+  # Vulnerable REST API with an OpenAPI 3 spec — exercises the api_vuln stage.
+  # After `up`, hit http://localhost:5000/createdb once to seed it.
+  vampi:
+    image: erev0s/vampi:latest
+    environment:
+      vulnerable: "1"
+      tokentimetolive: "300"
+    ports:
+      - "127.0.0.1:5000:5000"
+
+  # Classic web-vuln target (SQLi, XSS, LFI, command injection, …).
+  dvwa:
+    image: vulnerables/web-dvwa:latest
+    ports:
+      - "127.0.0.1:8090:80"
+
+  oob:
+    # minimal HTTP logger for blind-SSRF confirmation in e2e
+    image: mendhak/http-https-echo:34
+    environment:
+      HTTP_PORT: "8080"
+    ports:
+      - "127.0.0.1:8081:8080"

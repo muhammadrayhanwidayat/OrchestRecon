@@ -1,0 +1,14 @@
+{
+  "entries": [],
+  "provenance": [
+    {
+      "file": "scripts/agent.py",
+      "license": "Apache-2.0",
+      "name": "performing-hash-cracking-with-hashcat",
+      "skill_version": "1.0",
+      "source": "skill",
+      "symbol": "HASH_PATTERNS"
+    }
+  ],
+  "schema_version": 1
+}

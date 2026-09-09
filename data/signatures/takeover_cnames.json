@@ -1,0 +1,400 @@
+{
+  "entries": [
+    {
+      "cname": "amazonaws.com",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "cloud_cnames"
+        }
+      ],
+      "service": "amazonaws-com"
+    },
+    {
+      "cname": "amazonaws.com",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/process.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "takeover_services"
+        }
+      ],
+      "service": "amazonaws-com"
+    },
+    {
+      "cname": "azurewebsites.net",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "cloud_cnames"
+        }
+      ],
+      "service": "azurewebsites-net"
+    },
+    {
+      "cname": "azurewebsites.net",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/process.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "takeover_services"
+        }
+      ],
+      "service": "azurewebsites-net"
+    },
+    {
+      "cname": "bitbucket.io",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/process.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "takeover_services"
+        }
+      ],
+      "service": "bitbucket-io"
+    },
+    {
+      "cname": "blob.core.windows.net",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "cloud_cnames"
+        }
+      ],
+      "service": "blob-core-windows-net"
+    },
+    {
+      "cname": "cloudapp.azure.com",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "cloud_cnames"
+        }
+      ],
+      "service": "cloudapp-azure-com"
+    },
+    {
+      "cname": "cloudfront.net",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "cloud_cnames"
+        }
+      ],
+      "service": "cloudfront-net"
+    },
+    {
+      "cname": "cloudfront.net",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/process.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "takeover_services"
+        }
+      ],
+      "service": "cloudfront-net"
+    },
+    {
+      "cname": "fastly.net",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/process.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "takeover_services"
+        }
+      ],
+      "service": "fastly-net"
+    },
+    {
+      "cname": "ghost.io",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/process.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "takeover_services"
+        }
+      ],
+      "service": "ghost-io"
+    },
+    {
+      "cname": "github.io",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "cloud_cnames"
+        }
+      ],
+      "service": "github-io"
+    },
+    {
+      "cname": "github.io",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/process.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "takeover_services"
+        }
+      ],
+      "service": "github-io"
+    },
+    {
+      "cname": "gitlab.io",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/process.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "takeover_services"
+        }
+      ],
+      "service": "gitlab-io"
+    },
+    {
+      "cname": "herokuapp.com",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "cloud_cnames"
+        }
+      ],
+      "service": "herokuapp-com"
+    },
+    {
+      "cname": "herokuapp.com",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/process.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "takeover_services"
+        }
+      ],
+      "service": "herokuapp-com"
+    },
+    {
+      "cname": "myshopify.com",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/process.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "takeover_services"
+        }
+      ],
+      "service": "myshopify-com"
+    },
+    {
+      "cname": "pantheon.io",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/process.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "takeover_services"
+        }
+      ],
+      "service": "pantheon-io"
+    },
+    {
+      "cname": "readme.io",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/process.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "takeover_services"
+        }
+      ],
+      "service": "readme-io"
+    },
+    {
+      "cname": "s3.amazonaws.com",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "cloud_cnames"
+        }
+      ],
+      "service": "s3-amazonaws-com"
+    },
+    {
+      "cname": "shopify.com",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/process.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "takeover_services"
+        }
+      ],
+      "service": "shopify-com"
+    },
+    {
+      "cname": "surge.sh",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/process.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "takeover_services"
+        }
+      ],
+      "service": "surge-sh"
+    },
+    {
+      "cname": "zendesk.com",
+      "confidence": "tentative",
+      "fingerprint": "",
+      "http_status": 404,
+      "provenance": [
+        {
+          "file": "scripts/process.py",
+          "license": "Apache-2.0",
+          "name": "performing-subdomain-enumeration-with-subfinder",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "takeover_services"
+        }
+      ],
+      "service": "zendesk-com"
+    }
+  ],
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,25 @@
+# gitleaks configuration for OrchestRecon
+# Runs in CI and (optionally) as a pre-commit hook. The repo must stay clean.
+title = "OrchestRecon gitleaks config"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "telegram-bot-token"
+description = "Telegram Bot API token"
+regex = '''[0-9]{8,10}:AA[0-9A-Za-z_-]{33}'''
+keywords = ["bot", "telegram"]
+
+[allowlist]
+description = "Non-secret fixtures and templates"
+paths = [
+    '''\.env\.example$''',
+    '''tests/fixtures/.*''',
+]
+# Canonical SSRF probe targets / documentation placeholders are not secrets.
+regexTarget = "line"
+regexes = [
+    '''169\.254\.169\.254''',
+    '''example\.com''',
+]

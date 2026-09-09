@@ -1,0 +1,250 @@
+{
+  "category": "cache_poisoning",
+  "entries": [
+    {
+      "category": "cache_poisoning",
+      "confidence": "tentative",
+      "cwe": 444,
+      "id": "cache-poisoning-unkeyed-header",
+      "indicators": [],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "X-Forwarded-Host: evil.com",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-web-cache-poisoning-attack",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "unkeyed_headers"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "unkeyed-header"
+    },
+    {
+      "category": "cache_poisoning",
+      "confidence": "tentative",
+      "cwe": 444,
+      "id": "cache-poisoning-unkeyed-header-10",
+      "indicators": [],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "Transfer-Encoding: chunked",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-web-cache-poisoning-attack",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "unkeyed_headers"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "unkeyed-header"
+    },
+    {
+      "category": "cache_poisoning",
+      "confidence": "tentative",
+      "cwe": 444,
+      "id": "cache-poisoning-unkeyed-header-2",
+      "indicators": [],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "X-Forwarded-Scheme: http",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-web-cache-poisoning-attack",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "unkeyed_headers"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "unkeyed-header"
+    },
+    {
+      "category": "cache_poisoning",
+      "confidence": "tentative",
+      "cwe": 444,
+      "id": "cache-poisoning-unkeyed-header-3",
+      "indicators": [],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "X-Forwarded-Proto: http",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-web-cache-poisoning-attack",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "unkeyed_headers"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "unkeyed-header"
+    },
+    {
+      "category": "cache_poisoning",
+      "confidence": "tentative",
+      "cwe": 444,
+      "id": "cache-poisoning-unkeyed-header-4",
+      "indicators": [],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "X-Original-URL: /admin",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-web-cache-poisoning-attack",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "unkeyed_headers"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "unkeyed-header"
+    },
+    {
+      "category": "cache_poisoning",
+      "confidence": "tentative",
+      "cwe": 444,
+      "id": "cache-poisoning-unkeyed-header-5",
+      "indicators": [],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "X-Rewrite-URL: /admin",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-web-cache-poisoning-attack",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "unkeyed_headers"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "unkeyed-header"
+    },
+    {
+      "category": "cache_poisoning",
+      "confidence": "tentative",
+      "cwe": 444,
+      "id": "cache-poisoning-unkeyed-header-6",
+      "indicators": [],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "X-Host: evil.com",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-web-cache-poisoning-attack",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "unkeyed_headers"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "unkeyed-header"
+    },
+    {
+      "category": "cache_poisoning",
+      "confidence": "tentative",
+      "cwe": 444,
+      "id": "cache-poisoning-unkeyed-header-7",
+      "indicators": [],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "X-Forwarded-Server: evil.com",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-web-cache-poisoning-attack",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "unkeyed_headers"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "unkeyed-header"
+    },
+    {
+      "category": "cache_poisoning",
+      "confidence": "tentative",
+      "cwe": 444,
+      "id": "cache-poisoning-unkeyed-header-8",
+      "indicators": [],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "X-Forwarded-Port: 1337",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-web-cache-poisoning-attack",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "unkeyed_headers"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "unkeyed-header"
+    },
+    {
+      "category": "cache_poisoning",
+      "confidence": "tentative",
+      "cwe": 444,
+      "id": "cache-poisoning-unkeyed-header-9",
+      "indicators": [],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "X-Original-Host: evil.com",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "performing-web-cache-poisoning-attack",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "unkeyed_headers"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "unkeyed-header"
+    }
+  ],
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "schema_version": 1
+}

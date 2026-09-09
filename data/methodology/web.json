@@ -1,0 +1,973 @@
+{
+  "domain": "web",
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "schema_version": 1,
+  "sections": [
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#7-configure-telegram-optional",
+            "source": "vault"
+          },
+          "text_en": "Create a bot via [@BotFather](https://t.me/botfather)",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#7-configure-telegram-optional",
+            "source": "vault"
+          },
+          "text_en": "Get your chat ID from [@userinfobot](https://t.me/userinfobot)",
+          "text_id": ""
+        }
+      ],
+      "id": "web-methodologi-otomatis-7-configure-telegram-optional",
+      "source": {
+        "ref": "vault:bug hunting/methodologi otomatis.md#7-configure-telegram-optional",
+        "source": "vault"
+      },
+      "title_en": "7️⃣ Configure Telegram (Optional)",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#additional-resources",
+            "source": "vault"
+          },
+          "text_en": "[Amass Documentation](https://github.com/owasp-amass/amass)",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#additional-resources",
+            "source": "vault"
+          },
+          "text_en": "[httpx Documentation](https://github.com/projectdiscovery/httpx)",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#additional-resources",
+            "source": "vault"
+          },
+          "text_en": "[Nuclei Templates](https://github.com/projectdiscovery/nuclei-templates)",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#additional-resources",
+            "source": "vault"
+          },
+          "text_en": "[Nmap Reference](https://nmap.org/book/man.html)",
+          "text_id": ""
+        }
+      ],
+      "id": "web-methodologi-otomatis-additional-resources",
+      "source": {
+        "ref": "vault:bug hunting/methodologi otomatis.md#additional-resources",
+        "source": "vault"
+      },
+      "title_en": "📚 Additional Resources",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#best-practices",
+            "source": "vault"
+          },
+          "text_en": "Use VPN for anonymity (if permitted)",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#best-practices",
+            "source": "vault"
+          },
+          "text_en": "Respect robots.txt and security.txt",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#best-practices",
+            "source": "vault"
+          },
+          "text_en": "Follow bug bounty program rules",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#best-practices",
+            "source": "vault"
+          },
+          "text_en": "Keep logs for accountability",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#best-practices",
+            "source": "vault"
+          },
+          "text_en": "Use API rate limiting when available",
+          "text_id": ""
+        }
+      ],
+      "id": "web-methodologi-otomatis-best-practices",
+      "source": {
+        "ref": "vault:bug hunting/methodologi otomatis.md#best-practices",
+        "source": "vault"
+      },
+      "title_en": "Best Practices",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#critical-warnings",
+            "source": "vault"
+          },
+          "text_en": "**Authorization Required**: Only use on targets where you have explicit permission",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#critical-warnings",
+            "source": "vault"
+          },
+          "text_en": "**Rate Limiting**: Some tools may trigger rate limits or WAFs",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#critical-warnings",
+            "source": "vault"
+          },
+          "text_en": "**Legal Compliance**: Unauthorized scanning is illegal in most jurisdictions",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#critical-warnings",
+            "source": "vault"
+          },
+          "text_en": "**Responsible Disclosure**: Report findings through proper channels",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#critical-warnings",
+            "source": "vault"
+          },
+          "text_en": "**Telegram Security**: Never commit tokens to version control",
+          "text_id": ""
+        }
+      ],
+      "id": "web-methodologi-otomatis-critical-warnings",
+      "source": {
+        "ref": "vault:bug hunting/methodologi otomatis.md#critical-warnings",
+        "source": "vault"
+      },
+      "title_en": "⚠️ CRITICAL WARNINGS",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#output-files",
+            "source": "vault"
+          },
+          "text_en": "`subdomains.txt` - All discovered subdomains",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#output-files",
+            "source": "vault"
+          },
+          "text_en": "`live_hosts.txt` - Alive hosts with HTTP/HTTPS",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#output-files",
+            "source": "vault"
+          },
+          "text_en": "`nmap_quick_*.txt` - Quick nmap scans",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#output-files",
+            "source": "vault"
+          },
+          "text_en": "`nmap_deep_*.txt` - Detailed service scans",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#output-files",
+            "source": "vault"
+          },
+          "text_en": "`interesting_ports.txt` - Summary of interesting ports",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#output-files",
+            "source": "vault"
+          },
+          "text_en": "`nuclei_results.txt` - Human-readable vulnerability report",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#output-files",
+            "source": "vault"
+          },
+          "text_en": "`nuclei_results.json` - Machine-readable JSON results",
+          "text_id": ""
+        }
+      ],
+      "id": "web-methodologi-otomatis-output-files",
+      "source": {
+        "ref": "vault:bug hunting/methodologi otomatis.md#output-files",
+        "source": "vault"
+      },
+      "title_en": "📂 Output Files",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#prerequisites",
+            "source": "vault"
+          },
+          "text_en": "**OS**: WSL Ubuntu / Linux",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#prerequisites",
+            "source": "vault"
+          },
+          "text_en": "**Python**: 3.8+",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#prerequisites",
+            "source": "vault"
+          },
+          "text_en": "**Tools**: amass, assetfinder, httpx, nmap, nuclei",
+          "text_id": ""
+        }
+      ],
+      "id": "web-methodologi-otomatis-prerequisites",
+      "source": {
+        "ref": "vault:bug hunting/methodologi otomatis.md#prerequisites",
+        "source": "vault"
+      },
+      "title_en": "📋 Prerequisites",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#support",
+            "source": "vault"
+          },
+          "text_en": "Check the troubleshooting section",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#support",
+            "source": "vault"
+          },
+          "text_en": "Verify all tools are properly installed",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#support",
+            "source": "vault"
+          },
+          "text_en": "Review tool documentation",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#support",
+            "source": "vault"
+          },
+          "text_en": "Test tools individually outside the framework",
+          "text_id": ""
+        }
+      ],
+      "id": "web-methodologi-otomatis-support",
+      "source": {
+        "ref": "vault:bug hunting/methodologi otomatis.md#support",
+        "source": "vault"
+      },
+      "title_en": "🤝 Support",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#timeout-errors",
+            "source": "vault"
+          },
+          "text_en": "Increase timeout values in module files",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#timeout-errors",
+            "source": "vault"
+          },
+          "text_en": "Run scans during off-peak hours",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:bug hunting/methodologi otomatis.md#timeout-errors",
+            "source": "vault"
+          },
+          "text_en": "Check internet connection",
+          "text_id": ""
+        }
+      ],
+      "id": "web-methodologi-otomatis-timeout-errors",
+      "source": {
+        "ref": "vault:bug hunting/methodologi otomatis.md#timeout-errors",
+        "source": "vault"
+      },
+      "title_en": "Timeout Errors",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#b-data-integrity-failures",
+            "source": "vault"
+          },
+          "text_en": "Misalnya aplikasi webmail menyimpan **username dalam cookie**.",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#b-data-integrity-failures",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Jika pengguna mengubah isi cookie jadi username orang lain, dia bisa menyamar dan baca email orang tersebut!"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#b-data-integrity-failures",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Ini disebut **data integrity failure** karena aplikasi **percaya data dari pengguna**, padahal bisa dimodifikasi."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#b-data-integrity-failures",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "JWT = format token yang menyimpan data (key-value) dengan **perlindungan integritas**."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#b-data-integrity-failures",
+            "source": "vault"
+          },
+          "text_en": "JWT terdiri dari 3 bagian:",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#b-data-integrity-failures",
+            "source": "vault"
+          },
+          "text_en": "**Header**: berisi info algoritma tanda tangan (misal: HS256).",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#b-data-integrity-failures",
+            "source": "vault"
+          },
+          "text_en": "**Payload**: berisi data (misal: username).",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#b-data-integrity-failures",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "**Signature**: semacam hash yang dibentuk pakai **secret key server**, untuk menjamin payload tidak diubah."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#b-data-integrity-failures",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Semua bagian JWT adalah **base64 encoded**, bisa didecode online."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#b-data-integrity-failures",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Beberapa library JWT dulu **memiliki celah**: bisa diakali agar tidak memverifikasi signature."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#b-data-integrity-failures",
+            "source": "vault"
+          },
+          "text_en": "Ubah **header JWT**, set `alg: none`.",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#b-data-integrity-failures",
+            "source": "vault"
+          },
+          "text_en": "**Hapus bagian signature**, tapi tetap pertahankan titik di akhir token (`.`).",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#b-data-integrity-failures",
+            "source": "vault"
+          },
+          "text_en": "Ini memungkinkan penyerang membuat token palsu **tanpa perlu tanda tangan (signature)**.",
+          "text_id": ""
+        }
+      ],
+      "id": "web-owasp-top-10-2021-b-data-integrity-failures",
+      "source": {
+        "ref": "vault:my learning/owasp top 10 2021.md#b-data-integrity-failures",
+        "source": "vault"
+      },
+      "title_en": "B.Data Integrity Failures",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#injection",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Memeriksa apakah parameter \"mooing\" disetel. Jika ya, variabel $mooing akan berisi nilai yang dimasukkan ke dalam kolom input."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#injection",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Memeriksa apakah parameter \"cow\" disetel. Jika ya, variabel $cow akan berisi nilai yang diteruskan melalui parameter tersebut."
+        }
+      ],
+      "id": "web-owasp-top-10-2021-injection",
+      "source": {
+        "ref": "vault:my learning/owasp top 10 2021.md#injection",
+        "source": "vault"
+      },
+      "title_en": "Injection",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#kemampuan-ssrf-lanjutan",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "**Enumerasi jaringan internal** – Melihat IP, port, dan layanan internal (misalnya `127.0.0.1`, `http://localhost:8080`)."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#kemampuan-ssrf-lanjutan",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "**Akses layanan internal** – Kadang server bisa akses sistem yang tidak bisa dijangkau langsung dari luar (misal metadata cloud AWS)."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#kemampuan-ssrf-lanjutan",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "**Eksploitasi layanan non-HTTP** – Kadang bisa digunakan untuk **RCE (Remote Code Execution)** jika dikombinasikan dengan layanan tertentu seperti Redis atau Gopher."
+        }
+      ],
+      "id": "web-owasp-top-10-2021-kemampuan-ssrf-lanjutan",
+      "source": {
+        "ref": "vault:my learning/owasp top 10 2021.md#kemampuan-ssrf-lanjutan",
+        "source": "vault"
+      },
+      "title_en": "Kemampuan SSRF Lanjutan",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#listener-di-mesinku-netcat",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Endpoint `/download` **tidak memvalidasi parameter `server`**."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#listener-di-mesinku-netcat",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Server **mempercayai konten `server`** dan langsung membuat request HTTP ke alamat itu."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#listener-di-mesinku-netcat",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Kamu bisa **redirect request ke servermu sendiri**, dan **melihat data internal**, seperti:"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#listener-di-mesinku-netcat",
+            "source": "vault"
+          },
+          "text_en": "Header `X-API-KEY`",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#listener-di-mesinku-netcat",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Path yang biasanya bersifat privat/internal"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#listener-di-mesinku-netcat",
+            "source": "vault"
+          },
+          "text_en": "Mengakses endpoint `/admin` pakai API key",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#listener-di-mesinku-netcat",
+            "source": "vault"
+          },
+          "text_en": "Melakukan request ke internal system lain",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#listener-di-mesinku-netcat",
+            "source": "vault"
+          },
+          "text_en": "Potensi eksploitasi lebih lanjut (misal RCE, dump data, dll)",
+          "text_id": ""
+        }
+      ],
+      "id": "web-owasp-top-10-2021-listener-di-mesinku-netcat",
+      "source": {
+        "ref": "vault:my learning/owasp top 10 2021.md#listener-di-mesinku-netcat",
+        "source": "vault"
+      },
+      "title_en": "**Listener di Mesinku (Netcat)**",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#owasp-top-10-2021",
+            "source": "vault"
+          },
+          "text_en": "Broken Access Control",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#owasp-top-10-2021",
+            "source": "vault"
+          },
+          "text_en": "Cryptographic Failures",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#owasp-top-10-2021",
+            "source": "vault"
+          },
+          "text_en": "Insecure Design",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#owasp-top-10-2021",
+            "source": "vault"
+          },
+          "text_en": "Security Misconfiguration",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#owasp-top-10-2021",
+            "source": "vault"
+          },
+          "text_en": "Vulnerable and Outdated Components",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#owasp-top-10-2021",
+            "source": "vault"
+          },
+          "text_en": "Identification and Authentication Failures",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#owasp-top-10-2021",
+            "source": "vault"
+          },
+          "text_en": "Software and Data Integrity Failures",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#owasp-top-10-2021",
+            "source": "vault"
+          },
+          "text_en": "Security Logging & Monitoring Failures",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#owasp-top-10-2021",
+            "source": "vault"
+          },
+          "text_en": "Server-Side Request Forgery (SSRF)",
+          "text_id": ""
+        }
+      ],
+      "id": "web-owasp-top-10-2021-owasp-top-10-2021",
+      "source": {
+        "ref": "vault:my learning/owasp top 10 2021.md#owasp-top-10-2021",
+        "source": "vault"
+      },
+      "title_en": "OWASP Top 10 (2021)",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-logging-and-monitoring-failures",
+            "source": "vault"
+          },
+          "text_en": "Setiap aksi pengguna di web aplikasi **harus dicatat/log**.",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-logging-and-monitoring-failures",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Logging penting agar saat terjadi insiden, **jejak aktivitas penyerang bisa ditelusuri**."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-logging-and-monitoring-failures",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Tanpa log, kita tidak tahu apa yang dilakukan penyerang."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-logging-and-monitoring-failures",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "**Kerugian hukum/regulasi**: jika data pribadi bocor dan tidak ada bukti/log, pemilik aplikasi bisa terkena denda."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-logging-and-monitoring-failures",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "**Risiko serangan lanjutan**: penyerang bisa tetap aktif tanpa terdeteksi dan menyerang sistem lainnya."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-logging-and-monitoring-failures",
+            "source": "vault"
+          },
+          "text_en": "Kode status HTTP",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-logging-and-monitoring-failures",
+            "source": "vault"
+          },
+          "text_en": "Waktu kejadian (timestamp)",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-logging-and-monitoring-failures",
+            "source": "vault"
+          },
+          "text_en": "Username pengguna",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-logging-and-monitoring-failures",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Endpoint API atau halaman yang diakses"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-logging-and-monitoring-failures",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Logging penting **setelah insiden terjadi**, tapi **monitoring** dibutuhkan **untuk deteksi lebih awal**."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-logging-and-monitoring-failures",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Tujuannya agar bisa **menghentikan serangan atau meminimalkan dampaknya**."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-logging-and-monitoring-failures",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Percobaan login berulang atau akses ke halaman sensitif (seperti admin)"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-logging-and-monitoring-failures",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Permintaan dari IP asing atau lokasi tak biasa"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-logging-and-monitoring-failures",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Penggunaan tools otomatis (terlihat dari User-Agent atau kecepatan request)"
+        }
+      ],
+      "id": "web-owasp-top-10-2021-security-logging-and-monitoring-failures",
+      "source": {
+        "ref": "vault:my learning/owasp top 10 2021.md#security-logging-and-monitoring-failures",
+        "source": "vault"
+      },
+      "title_en": "Security Logging and Monitoring Failures",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-misconfiguration",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "**Izin yang dikonfigurasi dengan buruk pada layanan cloud**, seperti bucket S3."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-misconfiguration",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "**Fitur yang tidak diperlukan diaktifkan**, seperti layanan, halaman, akun, atau hak istimewa."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-misconfiguration",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "**Akun default dengan kata sandi yang belum diubah.**"
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-misconfiguration",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "**Pesan kesalahan yang terlalu rinci** dan memungkinkan penyerang mengetahui lebih banyak tentang sistem."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#security-misconfiguration",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "**Tidak menggunakan  [HTTP security headers](https://owasp.org/www-project-secure-headers/).**"
+        }
+      ],
+      "id": "web-owasp-top-10-2021-security-misconfiguration",
+      "source": {
+        "ref": "vault:my learning/owasp top 10 2021.md#security-misconfiguration",
+        "source": "vault"
+      },
+      "title_en": "Security Misconfiguration",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#server-side-request-forgery",
+            "source": "vault"
+          },
+          "text_en": "Aplikasi web kirim request ke provider SMS seperti:",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#server-side-request-forgery",
+            "source": "vault"
+          },
+          "text_en": "Tapi parameter `server` dalam URL diekspos ke pengguna:",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#server-side-request-forgery",
+            "source": "vault"
+          },
+          "text_en": "Penyerang mengubah parameter `server`:",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#server-side-request-forgery",
+            "source": "vault"
+          },
+          "text_en": "Aplikasi mengirim request ke:",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/owasp top 10 2021.md#server-side-request-forgery",
+            "source": "vault"
+          },
+          "text_en": "Penyerang **menangkap API key rahasia** dari request tersebut menggunakan tools seperti Netcat.",
+          "text_id": ""
+        }
+      ],
+      "id": "web-owasp-top-10-2021-server-side-request-forgery",
+      "source": {
+        "ref": "vault:my learning/owasp top 10 2021.md#server-side-request-forgery",
+        "source": "vault"
+      },
+      "title_en": "Server-Side Request Forgery",
+      "title_id": ""
+    },
+    {
+      "checklist": [
+        {
+          "source": {
+            "ref": "vault:my learning/sqlmap.md#tips-tambahan",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Gunakan `--crawl=1` untuk scan link di halaman."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/sqlmap.md#tips-tambahan",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Gunakan `--threads=5` untuk mempercepat proses."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/sqlmap.md#tips-tambahan",
+            "source": "vault"
+          },
+          "text_en": "",
+          "text_id": "Gunakan `--technique=BEUSTQ` untuk memilih teknik injection tertentu."
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/sqlmap.md#tips-tambahan",
+            "source": "vault"
+          },
+          "text_en": "<https://github.com/payloadbox/sql-injection-payload-list>",
+          "text_id": ""
+        },
+        {
+          "source": {
+            "ref": "vault:my learning/sqlmap.md#tips-tambahan",
+            "source": "vault"
+          },
+          "text_en": "<https://portswigger.net/web-security/sql-injection/cheat-sheet>",
+          "text_id": ""
+        }
+      ],
+      "id": "web-sqlmap-tips-tambahan",
+      "source": {
+        "ref": "vault:my learning/sqlmap.md#tips-tambahan",
+        "source": "vault"
+      },
+      "title_en": "Tips Tambahan",
+      "title_id": ""
+    }
+  ]
+}

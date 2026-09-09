@@ -1,0 +1,24 @@
+# e2e config — points at the local docker lab
+authorized: true
+operator: e2e
+scope:
+  include: ["localhost", "127.0.0.1"]
+  allow_private: true
+limits:
+  global_rps: 50
+  per_host_rps: 50
+  request_budget_per_check: 120
+oob:
+  provider: none
+stages:
+  subdomain: {enabled: false}
+  takeover: {enabled: false}
+  nuclei: {enabled: false}
+  content_discovery: {enabled: false}
+  api_vuln:
+    enabled: true
+    base_url: "http://localhost:8000/api"
+    openapi_url: "http://localhost:8000/api/openapi.json"
+    token_a: "e2e-token-a"
+telegram: {enabled: false}
+report: {formats: ["json", "md"], html: true}

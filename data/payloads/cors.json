@@ -1,0 +1,130 @@
+{
+  "category": "cors",
+  "entries": [
+    {
+      "category": "cors",
+      "confidence": "tentative",
+      "cwe": 942,
+      "id": "cors-origin-reflection",
+      "indicators": [],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "https://evil.com",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-cors-misconfiguration",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "EVIL_ORIGINS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "origin-reflection"
+    },
+    {
+      "category": "cors",
+      "confidence": "tentative",
+      "cwe": 942,
+      "id": "cors-origin-reflection-2",
+      "indicators": [],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "null",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-cors-misconfiguration",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "EVIL_ORIGINS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "origin-reflection"
+    },
+    {
+      "category": "cors",
+      "confidence": "tentative",
+      "cwe": 942,
+      "id": "cors-origin-reflection-3",
+      "indicators": [],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "http://localhost",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-cors-misconfiguration",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "EVIL_ORIGINS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "origin-reflection"
+    },
+    {
+      "category": "cors",
+      "confidence": "tentative",
+      "cwe": 942,
+      "id": "cors-origin-reflection-4",
+      "indicators": [],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "http://localhost:3000",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-cors-misconfiguration",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "EVIL_ORIGINS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "origin-reflection"
+    },
+    {
+      "category": "cors",
+      "confidence": "tentative",
+      "cwe": 942,
+      "id": "cors-origin-reflection-5",
+      "indicators": [],
+      "kind": "header",
+      "mode": "probe",
+      "owasp": "A05:2021",
+      "payload": "http://127.0.0.1",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "testing-cors-misconfiguration",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "EVIL_ORIGINS"
+        }
+      ],
+      "severity": "medium",
+      "tags": [],
+      "technique": "origin-reflection"
+    }
+  ],
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "schema_version": 1
+}

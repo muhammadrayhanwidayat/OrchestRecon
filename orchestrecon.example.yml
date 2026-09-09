@@ -1,0 +1,76 @@
+# OrchestRecon configuration (sample). Copy / edit as needed.
+# Precedence: CLI flag > environment (ORCHESTRECON_*, .env) > this file > defaults.
+
+output_dir: output
+data_dir: data
+
+# Recorded in authorization.log. Leave blank to use $USER.
+operator: ""
+# Set true to skip the interactive "type yes" authorization prompt.
+authorized: false
+
+scope:
+  include: []          # e.g. ["example.com", "*.example.com"]
+  exclude: []          # e.g. ["status.example.com"]
+  allow_private: false
+
+limits:
+  global_rps: 10
+  per_host_rps: 5
+  domain_concurrency: 2
+  host_concurrency: 4
+  request_budget_per_check: 300
+  nuclei_rate: 150
+  ffuf_rate: 50
+  http_timeout: 15
+  http_retries: 2
+
+stages:
+  subdomain: {enabled: true}
+  livehosts: {enabled: true, cdn: false}   # cdn: true adds httpx CDN/WAF detection (slow first run)
+  tech_detect: {enabled: true}
+  portscan: {enabled: true}
+  takeover: {enabled: true}
+  crawl: {enabled: true, depth: 3}          # needs katana and/or gau; auto-skips if absent
+  content_discovery:
+    enabled: true                            # needs ffuf; auto-skips if absent
+    wordlist: ""                             # path; falls back to seclists/dirb common.txt
+  js_analysis: {enabled: true}
+  param_discovery: {enabled: true}
+  web_vuln: {enabled: true}
+  api_vuln:
+    enabled: true
+    base_url: ""          # e.g. https://api.example.com  (else auto-detected from live hosts)
+    openapi_url: ""       # e.g. https://api.example.com/openapi.json
+    token_a: ""           # bearer token for the primary test account (enables BOLA / JWT / mass-assignment)
+    token_b: ""           # bearer token for a second, lower-priv account (enables cross-account BOLA / BFLA)
+  nuclei:
+    enabled: true
+    templates: ["http/cves/", "http/exposures/", "http/misconfiguration/", "http/exposed-panels/"]
+    severity: ["low", "medium", "high", "critical"]
+
+oob:
+  provider: none        # none | interactsh | domain | builtin
+  domain: ""            # your listener domain when provider=domain
+
+aggressive:
+  enabled: false        # master switch; each destructive check also needs its own flag
+  sqlmap_dump: false
+  bola_write: false
+  ssti_rce: false
+  prototype_pollution_rce: false
+  traversal_deep: false
+  xxe_oob: false
+  graphql_dos: false
+  ffuf_aggressive: false
+
+report:
+  formats: ["json", "md"]
+  html: false
+
+telegram:
+  enabled: true
+  min_severity: medium  # only firm+ findings at/above this severity are listed
+  # token / chat_id come from TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID (never commit them)
+
+tools: {}               # optional path overrides, e.g. {nuclei: /opt/bin/nuclei}

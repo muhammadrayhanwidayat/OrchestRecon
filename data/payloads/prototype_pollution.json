@@ -1,0 +1,292 @@
+{
+  "category": "prototype_pollution",
+  "entries": [
+    {
+      "category": "prototype_pollution",
+      "confidence": "tentative",
+      "cwe": 1321,
+      "id": "prototype-pollution-json-proto",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "A08:2021",
+      "payload": "{\"__proto__\": {\"isAdmin\": true}}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-prototype-pollution-in-javascript",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "PROTOTYPE_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "json-proto"
+    },
+    {
+      "category": "prototype_pollution",
+      "confidence": "tentative",
+      "cwe": 1321,
+      "id": "prototype-pollution-json-proto-2",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "A08:2021",
+      "payload": "{\"__proto__\": {\"role\": \"admin\"}}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-prototype-pollution-in-javascript",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "PROTOTYPE_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "json-proto"
+    },
+    {
+      "category": "prototype_pollution",
+      "confidence": "tentative",
+      "cwe": 1321,
+      "id": "prototype-pollution-json-proto-3",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "A08:2021",
+      "payload": "{\"constructor\": {\"prototype\": {\"isAdmin\": true}}}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-prototype-pollution-in-javascript",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "PROTOTYPE_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "json-proto"
+    },
+    {
+      "category": "prototype_pollution",
+      "confidence": "tentative",
+      "cwe": 1321,
+      "id": "prototype-pollution-json-proto-4",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "A08:2021",
+      "payload": "{\"__proto__\": {\"status\": 200}}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-prototype-pollution-in-javascript",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "PROTOTYPE_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "json-proto"
+    },
+    {
+      "category": "prototype_pollution",
+      "confidence": "tentative",
+      "cwe": 1321,
+      "id": "prototype-pollution-json-proto-5",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "A08:2021",
+      "payload": "{\"__proto__\": {\"polluted\": true}}",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-prototype-pollution-in-javascript",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "PROTOTYPE_PAYLOADS"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "json-proto"
+    },
+    {
+      "category": "prototype_pollution",
+      "confidence": "tentative",
+      "cwe": 1321,
+      "id": "prototype-pollution-query-proto",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A08:2021",
+      "payload": "__proto__[isAdmin]=true",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-prototype-pollution-in-javascript",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "PROTOTYPE_PAYLOADS_QUERY"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "query-proto"
+    },
+    {
+      "category": "prototype_pollution",
+      "confidence": "tentative",
+      "cwe": 1321,
+      "id": "prototype-pollution-query-proto-2",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A08:2021",
+      "payload": "__proto__[role]=admin",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-prototype-pollution-in-javascript",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "PROTOTYPE_PAYLOADS_QUERY"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "query-proto"
+    },
+    {
+      "category": "prototype_pollution",
+      "confidence": "tentative",
+      "cwe": 1321,
+      "id": "prototype-pollution-query-proto-3",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A08:2021",
+      "payload": "constructor[prototype][isAdmin]=true",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-prototype-pollution-in-javascript",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "PROTOTYPE_PAYLOADS_QUERY"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "query-proto"
+    },
+    {
+      "category": "prototype_pollution",
+      "confidence": "tentative",
+      "cwe": 1321,
+      "id": "prototype-pollution-query-proto-4",
+      "indicators": [],
+      "kind": "query",
+      "mode": "probe",
+      "owasp": "A08:2021",
+      "payload": "__proto__.isAdmin=true",
+      "provenance": [
+        {
+          "file": "scripts/agent.py",
+          "license": "Apache-2.0",
+          "name": "exploiting-prototype-pollution-in-javascript",
+          "skill_version": "1.0",
+          "source": "skill",
+          "symbol": "PROTOTYPE_PAYLOADS_QUERY"
+        }
+      ],
+      "severity": "high",
+      "tags": [],
+      "technique": "query-proto"
+    },
+    {
+      "category": "prototype_pollution",
+      "confidence": "tentative",
+      "cwe": 0,
+      "id": "prototype-pollution-vault-fungsinya-apa",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "",
+      "payload": "{ \"__proto__\": { \"newProperty\": \"value\" } }",
+      "provenance": [
+        {
+          "ref": "vault:my learning/WEB PENTESTING/Advanced Server-Side Attacks/prototype pollution.md#fungsinya-apa",
+          "source": "vault"
+        }
+      ],
+      "severity": "medium",
+      "tags": [
+        "vault"
+      ],
+      "technique": "vault-fungsinya-apa"
+    },
+    {
+      "category": "prototype_pollution",
+      "confidence": "tentative",
+      "cwe": 0,
+      "id": "prototype-pollution-vault-fungsinya-apa-2",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "",
+      "payload": "{ \"__proto__\": { \"newProperty\": \"hacked\" } }",
+      "provenance": [
+        {
+          "ref": "vault:my learning/WEB PENTESTING/Advanced Server-Side Attacks/prototype pollution.md#fungsinya-apa",
+          "source": "vault"
+        }
+      ],
+      "severity": "medium",
+      "tags": [
+        "vault"
+      ],
+      "technique": "vault-fungsinya-apa"
+    },
+    {
+      "category": "prototype_pollution",
+      "confidence": "tentative",
+      "cwe": 0,
+      "id": "prototype-pollution-vault-taruhnya-di-mana",
+      "indicators": [],
+      "kind": "json_body",
+      "mode": "probe",
+      "owasp": "",
+      "payload": "{ \"__proto__\": { \"toString\": \"Just crash the server\" } }",
+      "provenance": [
+        {
+          "ref": "vault:my learning/WEB PENTESTING/Advanced Server-Side Attacks/prototype pollution.md#taruhnya-di-mana",
+          "source": "vault"
+        }
+      ],
+      "severity": "medium",
+      "tags": [
+        "vault"
+      ],
+      "technique": "vault-taruhnya-di-mana"
+    }
+  ],
+  "generators": [
+    "extract_skills@54a79883",
+    "extract_vault@621072a"
+  ],
+  "schema_version": 1
+}
