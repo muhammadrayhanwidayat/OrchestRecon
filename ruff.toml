@@ -1,0 +1,17 @@
+target-version = "py39"
+line-length = 120
+
+[lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = [
+    "E501",   # long lines (colorama banners, payload strings)
+    "E741",   # ambiguous var name (l)
+    "B008",   # function call in default arg
+]
+
+[lint.per-file-ignores]
+"modules/*" = ["E402", "B904", "B007", "F841", "UP015", "UP032"]   # legacy stage code, replaced incrementally
+"tests/*" = ["E402", "E702"]
+"tools/*" = ["E402"]
+"orchestrecon/*" = ["E402"]
+"orchestrecon/data_loader.py" = ["E402", "B019"]   # DataLoader is per-run and short-lived
